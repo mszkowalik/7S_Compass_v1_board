@@ -10,8 +10,8 @@
 	)
 	(lib_symbols)
 	(sheet
-		(at 29.21 105.41)
-		(size 33.02 25.4)
+		(at 66.04 109.22)
+		(size 25.4 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -26,7 +26,7 @@
 		)
 		(uuid "14d4fc35-b012-4b3a-8a5a-5d3b62930e12")
 		(property "Sheetname" "GNSS"
-			(at 29.21 104.6984 0)
+			(at 66.04 108.5084 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35,7 +35,7 @@
 			)
 		)
 		(property "Sheetfile" "GNSS.kicad_sch"
-			(at 29.21 131.3946 0)
+			(at 66.04 140.2846 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52,7 +52,7 @@
 		)
 	)
 	(sheet
-		(at 168.91 83.82)
+		(at 156.21 81.28)
 		(size 30.48 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -68,7 +68,7 @@
 		)
 		(uuid "7c134b51-c63f-4956-821a-2d89c6c0d38a")
 		(property "Sheetname" "MAG"
-			(at 168.91 83.1084 0)
+			(at 156.21 80.5684 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -77,12 +77,42 @@
 			)
 		)
 		(property "Sheetfile" "MAG.kicad_sch"
-			(at 168.91 100.9146 0)
+			(at 156.21 98.3746 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "MAG_nINT" output
+			(at 156.21 85.09 180)
+			(uuid "950d24c5-8990-4315-bc7a-5298ea2cf312")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MAG_SCL" bidirectional
+			(at 156.21 91.44 180)
+			(uuid "aee7ba5a-1da2-452a-b386-958c46ee3f7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MAG_SDA" bidirectional
+			(at 156.21 88.9 180)
+			(uuid "c9777c55-44d9-47b5-9ee8-f9c51cbab8be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -94,8 +124,8 @@
 		)
 	)
 	(sheet
-		(at 57.15 63.5)
-		(size 34.29 36.83)
+		(at 66.04 63.5)
+		(size 25.4 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -110,7 +140,7 @@
 		)
 		(uuid "aa830f52-6c3b-452e-bd35-0bd53c51d633")
 		(property "Sheetname" "PWR"
-			(at 57.15 62.7884 0)
+			(at 66.04 62.7884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -119,12 +149,132 @@
 			)
 		)
 		(property "Sheetfile" "PWR.kicad_sch"
-			(at 57.15 100.9146 0)
+			(at 66.04 100.9146 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BAT_EN" input
+			(at 91.44 74.93 0)
+			(uuid "7c86af69-12d9-493c-9e96-2cc2ebadc2ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BAT_LOW_POWER" output
+			(at 91.44 97.79 0)
+			(uuid "ef30e9a3-bd67-4e72-8cd2-26e57b7b0012")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CHRG_nCE" input
+			(at 91.44 77.47 0)
+			(uuid "76098164-ee63-43e0-acd4-2c2866c41a11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CHRG_nINT" output
+			(at 91.44 88.9 0)
+			(uuid "936e9f25-da40-415b-9f2d-3c317764b57e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CHRG_nPG" output
+			(at 91.44 92.71 0)
+			(uuid "0794cc53-3418-4101-8648-692686ddee6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_PG" output
+			(at 91.44 95.25 0)
+			(uuid "d2868e36-053c-438b-b854-75cbdeb8d4dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_SCL" tri_state
+			(at 91.44 86.36 0)
+			(uuid "84e4914d-aa5b-4481-a6e9-47e675c03290")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_SDA" tri_state
+			(at 91.44 83.82 0)
+			(uuid "2fee90fe-2012-4fbe-8887-b19798eb3a0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_SW" output
+			(at 91.44 81.28 0)
+			(uuid "5b4c112d-8a70-4727-8e07-7dfeb12fd279")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DM" tri_state
+			(at 91.44 71.12 0)
+			(uuid "853a5ff1-a069-433d-a259-e29b1f0be07c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" tri_state
+			(at 91.44 68.58 0)
+			(uuid "a4cf4673-aaba-4385-808d-e89a134ff4f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS" output
+			(at 91.44 66.04 0)
+			(uuid "dfb9d7ab-4c17-4864-8873-ad519d450c43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -178,7 +328,7 @@
 		)
 	)
 	(sheet
-		(at 168.91 64.77)
+		(at 156.21 63.5)
 		(size 30.48 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -194,7 +344,7 @@
 		)
 		(uuid "f9a135c0-3eb7-4b58-9837-16927ca9279a")
 		(property "Sheetname" "LED"
-			(at 168.91 64.0584 0)
+			(at 156.21 62.7884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -203,7 +353,7 @@
 			)
 		)
 		(property "Sheetfile" "LED.kicad_sch"
-			(at 168.91 76.7846 0)
+			(at 156.21 75.5146 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -212,7 +362,7 @@
 			)
 		)
 		(pin "LEN_DIN" input
-			(at 168.91 72.39 180)
+			(at 156.21 71.12 180)
 			(uuid "11fb099d-d880-4433-a54d-4ad462f4b1e7")
 			(effects
 				(font
@@ -222,7 +372,7 @@
 			)
 		)
 		(pin "LEN_nEN" input
-			(at 168.91 68.58 180)
+			(at 156.21 67.31 180)
 			(uuid "cab03c67-0818-4475-93e1-e0e07c2ebc6f")
 			(effects
 				(font

@@ -1,4 +1,11 @@
-26221781886897583
+26228806175769269
+7Sigma
+ANT-TH_L9.0-W9.0_BWGNSCNX9-9W2
+
+
+0
+1
+1
 7Sigma
 ANT_1206_3216Metric
 Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator
@@ -6,6 +13,13 @@ resistor
 0
 2
 2
+7Sigma
+DFN-6_1.6x1mm-P0.55mm
+
+
+0
+6
+6
 7Sigma
 Kinghelm_KH5220-A36
 Kinghelm_KH5220-A36
@@ -104286,6 +104300,13 @@ Varistor VF
 2
 2
 easyeda2kicad
+ANT-TH_L9.0-W9.0_BWGNSCNX9-9W2
+
+
+0
+1
+1
+easyeda2kicad
 C0402
 
 
@@ -104390,6 +104411,13 @@ LED0402-R-RD_RED
 0
 2
 2
+easyeda2kicad
+LGA-12_L2.0-W2.0-P0.50-BL
+
+
+0
+12
+12
 easyeda2kicad
 LGA-14_L3.0-W2.5-P0.50-TL
 

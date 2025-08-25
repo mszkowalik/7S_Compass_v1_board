@@ -4380,6 +4380,203 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Resistor:0402WGF5101TCE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "5K1"
+				(at -1.524 0 90)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "5K1 63mW 1% 0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Power" "63mW"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint_Name" "0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer 1" "Uni-Royal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part Number 1" "0402WGF5101TCE"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 1" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 1" "C25905"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C25905"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0402WGF5101TCE_0_1"
+				(rectangle
+					(start -0.762 2.032)
+					(end 0.762 -2.032)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0402WGF5101TCE_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.778)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.778)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Resistor:0402WGF7683TCE"
 			(pin_numbers
 				(hide yes)
@@ -4735,203 +4932,6 @@
 				)
 			)
 			(symbol "0805W4F100MT5E_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.778)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.778)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Resistor:0805W8F5101T5E"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "5K1"
-				(at -1.524 0 90)
-				(do_not_autoplace)
-				(effects
-					(font
-						(size 1.016 1.016)
-					)
-				)
-			)
-			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-				(at -1.778 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221127_UNI-ROYAL-Uniroyal-Elec-0805W8F5101T5E_C27834.pdf"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "5K1 125mW 1% 0805"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Power" "125mW"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" "1%"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Footprint_Name" "0805"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer 1" "Uni-Royal"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer Part Number 1" "0805W8F5101T5E"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Supplier 1" "LCSC"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Supplier Part Number 1" "C27834"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC Part" "C27834"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "0805W8F5101T5E_0_1"
-				(rectangle
-					(start -0.762 2.032)
-					(end 0.762 -2.032)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0805W8F5101T5E_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.778)
@@ -6440,12 +6440,6 @@
 		(uuid "91c1df7d-d6bd-4f23-a95c-1ad9f6449456")
 	)
 	(junction
-		(at 99.06 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9629eb65-ea8d-4423-a060-73c990cb5e48")
-	)
-	(junction
 		(at 222.25 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6498,6 +6492,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9633522-8cbf-4f0f-8d15-d72e9287c896")
+	)
+	(junction
+		(at 99.06 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da381bc7-cb2b-4f28-8c2e-d34b4e8ee0eb")
+	)
+	(junction
+		(at 92.71 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc17bb3f-86f2-4d4c-8fd2-0a44c3019d7c")
 	)
 	(junction
 		(at 223.52 137.16)
@@ -6589,16 +6595,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 115.57) (xy 110.49 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16d99629-cb61-4ce2-bb9f-1d3d94799cd2")
-	)
-	(wire
-		(pts
 			(xy 173.99 146.05) (xy 173.99 148.59)
 		)
 		(stroke
@@ -6629,7 +6625,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 115.57) (xy 99.06 119.38)
+			(xy 92.71 115.57) (xy 92.71 119.38)
 		)
 		(stroke
 			(width 0)
@@ -6809,6 +6805,26 @@
 			(type default)
 		)
 		(uuid "3f40c5ac-906c-4375-bb14-67e39c8c3db0")
+	)
+	(wire
+		(pts
+			(xy 92.71 115.57) (xy 110.49 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42a6d1b4-294f-4495-854e-aab0916bbe31")
+	)
+	(wire
+		(pts
+			(xy 99.06 113.03) (xy 99.06 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "431ce17f-10d0-45b4-8793-894a1eb09061")
 	)
 	(wire
 		(pts
@@ -7039,7 +7055,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 115.57) (xy 99.06 115.57)
+			(xy 90.17 115.57) (xy 92.71 115.57)
 		)
 		(stroke
 			(width 0)
@@ -7163,6 +7179,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 113.03) (xy 110.49 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b7094fe-6040-4e25-a681-6d9b5eaac322")
+	)
+	(wire
+		(pts
 			(xy 107.95 101.6) (xy 110.49 101.6)
 		)
 		(stroke
@@ -7174,7 +7200,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 113.03) (xy 110.49 113.03)
+			(xy 90.17 113.03) (xy 99.06 113.03)
 		)
 		(stroke
 			(width 0)
@@ -7749,7 +7775,7 @@
 		)
 		(uuid "090ac4e1-ecd2-4cca-9277-c9e73e93890e")
 	)
-	(hierarchical_label "BAT_SDA"
+	(hierarchical_label "PWR_SDA"
 		(shape tri_state)
 		(at 275.59 73.66 0)
 		(effects
@@ -7793,7 +7819,7 @@
 		)
 		(uuid "330bb5eb-6d7f-4e9e-a89c-a566eef83d32")
 	)
-	(hierarchical_label "BAT_CHRG_nCE"
+	(hierarchical_label "CHRG_nCE"
 		(shape input)
 		(at 90.17 105.41 180)
 		(effects
@@ -7826,7 +7852,7 @@
 		)
 		(uuid "530135d4-2146-4752-9435-574a4f3ebf99")
 	)
-	(hierarchical_label "BAT_nPG"
+	(hierarchical_label "CHRG_nPG"
 		(shape output)
 		(at 90.17 115.57 180)
 		(effects
@@ -7837,7 +7863,7 @@
 		)
 		(uuid "8f0ecc5d-e22a-4053-94f0-bd034da64bd6")
 	)
-	(hierarchical_label "BAT_SCL"
+	(hierarchical_label "PWR_SCL"
 		(shape tri_state)
 		(at 275.59 76.2 0)
 		(effects
@@ -7848,7 +7874,7 @@
 		)
 		(uuid "d0a37243-187d-4f98-82c4-bf6af656c489")
 	)
-	(hierarchical_label "BAT_nINT"
+	(hierarchical_label "CHRG_nINT"
 		(shape output)
 		(at 90.17 113.03 180)
 		(effects
@@ -8932,146 +8958,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Resistor:0805W8F5101T5E")
-		(at 49.53 106.68 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3705c918-c9e0-4429-a47b-ac4e4e657d13")
-		(property "Reference" "R1"
-			(at 49.53 104.648 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5K1"
-			(at 49.53 108.204 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 49.53 108.458 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221127_UNI-ROYAL-Uniroyal-Elec-0805W8F5101T5E_C27834.pdf"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "5K1 125mW 1% 0805"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power" "125mW"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0805"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "Uni-Royal"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "0805W8F5101T5E"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C27834"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C27834"
-			(at 49.53 106.68 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "db597ff7-2e06-42d9-9db8-a9619f301e51")
-		)
-		(pin "2"
-			(uuid "b684b981-cfb7-41a4-ad28-14cb901b3e05")
-		)
-		(instances
-			(project ""
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDD")
 		(at 255.27 113.03 0)
 		(mirror y)
@@ -9731,7 +9617,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 99.06 127 0)
+		(at 92.71 127 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9740,7 +9626,7 @@
 		(dnp no)
 		(uuid "4ac8f008-e7fa-4bb3-8489-5515b091689d")
 		(property "Reference" "#PWR051"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9749,7 +9635,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 99.06 130.556 0)
+			(at 92.71 130.556 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9757,7 +9643,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 127 0)
+			(at 92.71 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9766,7 +9652,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 127 0)
+			(at 92.71 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9775,7 +9661,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 99.06 127 0)
+			(at 92.71 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11159,6 +11045,147 @@
 		)
 	)
 	(symbol
+		(lib_id "Resistor:0402WGF1003TCE")
+		(at 99.06 123.19 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "763ded53-c1d8-4921-aaea-c0c4c3a47d3c")
+		(property "Reference" "R4"
+			(at 97.028 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 100.584 123.19 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 100.838 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100K 63mW 1% 0402"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power" "63mW"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Uni-Royal"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "0402WGF1003TCE"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C25741"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C25741"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f099d565-b9e6-41bd-84aa-a56b30c5cf9c")
+		)
+		(pin "2"
+			(uuid "24155a92-b90e-4337-b414-1f6bd2de42ff")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistors:AO3401A")
 		(at 186.69 106.68 90)
 		(unit 1)
@@ -11886,6 +11913,146 @@
 		)
 	)
 	(symbol
+		(lib_id "Resistor:0402WGF5101TCE")
+		(at 49.53 106.68 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8d84f4f9-c4ed-40c1-8192-6a543f658602")
+		(property "Reference" "R1"
+			(at 49.53 104.648 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5K1"
+			(at 49.53 108.204 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 49.53 108.458 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "5K1 63mW 1% 0402"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power" "63mW"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Uni-Royal"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "0402WGF5101TCE"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C25905"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C25905"
+			(at 49.53 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e1320d17-252f-4c13-a0e9-e54fa772a24f")
+		)
+		(pin "2"
+			(uuid "295369b4-31fb-4372-b7e6-a49771f11d5f")
+		)
+		(instances
+			(project ""
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Resistor:0402WGF220JTCE")
 		(at 49.53 119.38 90)
 		(unit 1)
@@ -12579,7 +12746,7 @@
 	)
 	(symbol
 		(lib_id "Resistor:0402WGF1003TCE")
-		(at 99.06 123.19 0)
+		(at 92.71 123.19 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12588,7 +12755,7 @@
 		(dnp no)
 		(uuid "9f1c2b46-1498-48fe-8f3e-fd4d86107a3f")
 		(property "Reference" "R3"
-			(at 97.028 123.19 90)
+			(at 90.678 123.19 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12596,7 +12763,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 100.584 123.19 90)
+			(at 94.234 123.19 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -12605,7 +12772,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 100.838 123.19 90)
+			(at 94.488 123.19 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12614,7 +12781,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12623,7 +12790,7 @@
 			)
 		)
 		(property "Description" "100K 63mW 1% 0402"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12632,7 +12799,7 @@
 			)
 		)
 		(property "Power" "63mW"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12641,7 +12808,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12650,7 +12817,7 @@
 			)
 		)
 		(property "Footprint_Name" "0402"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12659,7 +12826,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Uni-Royal"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12668,7 +12835,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "0402WGF1003TCE"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12677,7 +12844,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12686,7 +12853,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C25741"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12695,7 +12862,7 @@
 			)
 		)
 		(property "LCSC Part" "C25741"
-			(at 99.06 123.19 0)
+			(at 92.71 123.19 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12844,6 +13011,72 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
 					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 99.06 127 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a91c680a-456b-4c8e-bd3f-cab63e5059eb")
+		(property "Reference" "#PWR037"
+			(at 99.06 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 99.06 130.556 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 99.06 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d94c74ae-e053-4886-8a74-e362fa2ff157")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -13792,6 +14025,146 @@
 			(project ""
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Resistor:0402WGF5101TCE")
+		(at 55.88 109.22 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c0f317db-b314-4c7e-8be7-8da2ad0829fd")
+		(property "Reference" "R2"
+			(at 55.88 107.188 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5K1"
+			(at 55.88 110.744 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 55.88 110.998 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "5K1 63mW 1% 0402"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power" "63mW"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Uni-Royal"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "0402WGF5101TCE"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C25905"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C25905"
+			(at 55.88 109.22 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e9fe0846-9699-473d-b60d-650a843957c2")
+		)
+		(pin "2"
+			(uuid "ce183e4e-9c26-439c-8d79-a1aab9301515")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -15328,146 +15701,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
 					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Resistor:0805W8F5101T5E")
-		(at 55.88 109.22 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "fd5717e2-d5cb-41be-a229-91f977cf44db")
-		(property "Reference" "R2"
-			(at 55.88 107.188 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5K1"
-			(at 55.88 110.744 90)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 55.88 110.998 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221127_UNI-ROYAL-Uniroyal-Elec-0805W8F5101T5E_C27834.pdf"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "5K1 125mW 1% 0805"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power" "125mW"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0805"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "Uni-Royal"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "0805W8F5101T5E"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C27834"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C27834"
-			(at 55.88 109.22 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d0572dbb-5eba-477a-996a-f2c4223d8929")
-		)
-		(pin "2"
-			(uuid "18dfa4cf-caf0-4d38-818f-c2f034ca6ef3")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
-					(reference "R2")
 					(unit 1)
 				)
 			)

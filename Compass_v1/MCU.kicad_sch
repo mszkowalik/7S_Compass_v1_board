@@ -3677,12 +3677,6 @@
 		(uuid "0ce53140-8398-4732-8056-205416859338")
 	)
 	(junction
-		(at 242.57 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0e682269-c1f7-4634-a5b8-cbd750444c17")
-	)
-	(junction
 		(at 163.83 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3731,22 +3725,10 @@
 		(uuid "4bc5517d-195c-4174-b902-7723bc184dc0")
 	)
 	(junction
-		(at 259.08 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "62d93eea-2338-4210-9d4d-6816482b29a7")
-	)
-	(junction
 		(at 163.83 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "66a82949-56c8-449d-b699-a0da19923749")
-	)
-	(junction
-		(at 210.82 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d92c558-3ae9-4f36-9f1e-178cef87e35a")
 	)
 	(junction
 		(at 163.83 77.47)
@@ -3773,34 +3755,10 @@
 		(uuid "801169fc-ec65-42fa-8f60-de65f887465c")
 	)
 	(junction
-		(at 231.14 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "83a4b302-8f73-4f12-92c5-68db9b3cfcd1")
-	)
-	(junction
-		(at 231.14 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8805e6f2-02b2-4be0-88e7-60899da48f15")
-	)
-	(junction
-		(at 242.57 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c3f1758-f60a-4a4a-82e0-68460c34eac8")
-	)
-	(junction
 		(at 163.83 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f11e537-cb99-4621-8233-d08b4d1405c3")
-	)
-	(junction
-		(at 210.82 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a822b211-5a9c-41d0-9428-682dd28abb1a")
 	)
 	(junction
 		(at 163.83 80.01)
@@ -3843,12 +3801,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d680815d-a62f-44d5-a3a9-77de2ed35332")
-	)
-	(junction
-		(at 259.08 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d78d720f-75ca-460e-b79c-de23ccadca31")
 	)
 	(junction
 		(at 163.83 69.85)
@@ -3920,7 +3872,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 25.4) (xy 259.08 25.4)
+			(xy 254 25.4) (xy 271.78 25.4)
 		)
 		(stroke
 			(width 0)
@@ -3990,7 +3942,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 52.07) (xy 210.82 52.07)
+			(xy 199.39 52.07) (xy 213.36 52.07)
 		)
 		(stroke
 			(width 0)
@@ -4030,16 +3982,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 25.4) (xy 246.38 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bbc01c2-ea71-42fe-a047-97c02360b8c6")
-	)
-	(wire
-		(pts
 			(xy 82.55 45.72) (xy 115.57 45.72)
 		)
 		(stroke
@@ -4057,16 +3999,6 @@
 			(type default)
 		)
 		(uuid "1f7be18d-05a9-42f9-9183-f470019f2629")
-	)
-	(wire
-		(pts
-			(xy 210.82 25.4) (xy 213.36 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20f20981-c457-40d8-9e28-ccd8e4f037c2")
 	)
 	(wire
 		(pts
@@ -4270,16 +4202,6 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 52.07) (xy 271.78 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46a1a9e7-9c57-4bc9-a660-c389ff2cf09a")
-	)
-	(wire
-		(pts
 			(xy 82.55 134.62) (xy 115.57 134.62)
 		)
 		(stroke
@@ -4350,7 +4272,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 25.4) (xy 242.57 25.4)
+			(xy 223.52 25.4) (xy 246.38 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4380,7 +4302,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 52.07) (xy 259.08 52.07)
+			(xy 254 52.07) (xy 271.78 52.07)
 		)
 		(stroke
 			(width 0)
@@ -4610,16 +4532,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 25.4) (xy 231.14 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a054a05d-9f14-4180-b1e0-549dfa6ad236")
-	)
-	(wire
-		(pts
 			(xy 111.76 127) (xy 115.57 127)
 		)
 		(stroke
@@ -4660,7 +4572,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 52.07) (xy 231.14 52.07)
+			(xy 223.52 52.07) (xy 246.38 52.07)
 		)
 		(stroke
 			(width 0)
@@ -4677,16 +4589,6 @@
 			(type default)
 		)
 		(uuid "bec36d46-89f0-4622-834a-80d454dc19ee")
-	)
-	(wire
-		(pts
-			(xy 242.57 52.07) (xy 246.38 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c32767a2-c041-469a-b401-17eddb7841a6")
 	)
 	(wire
 		(pts
@@ -4707,16 +4609,6 @@
 			(type default)
 		)
 		(uuid "c7b2d255-c523-4d58-a9f6-4289359243da")
-	)
-	(wire
-		(pts
-			(xy 231.14 52.07) (xy 242.57 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7be7831-f204-4e64-bd6e-3b8ad32a3ff1")
 	)
 	(wire
 		(pts
@@ -4750,16 +4642,6 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 25.4) (xy 271.78 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cec15a69-bc61-4802-a4f4-2780ea00e9f0")
-	)
-	(wire
-		(pts
 			(xy 219.71 128.27) (xy 251.46 128.27)
 		)
 		(stroke
@@ -4777,16 +4659,6 @@
 			(type default)
 		)
 		(uuid "d01abf7a-6a89-42db-85e1-1f86502e8d74")
-	)
-	(wire
-		(pts
-			(xy 210.82 52.07) (xy 213.36 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d463a479-c3fb-413f-bd50-9417b0033a97")
 	)
 	(wire
 		(pts
@@ -4860,7 +4732,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 25.4) (xy 210.82 25.4)
+			(xy 199.39 25.4) (xy 213.36 25.4)
 		)
 		(stroke
 			(width 0)
@@ -5221,7 +5093,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 227.33 25.4 0)
+		(at 237.49 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5230,7 +5102,7 @@
 		)
 		(uuid "3e6a23a4-0aed-40df-83a9-6a96a2a06e08")
 		(property "Netclass" "SC_50R"
-			(at 224.028 21.336 0)
+			(at 234.188 21.336 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5239,7 +5111,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -1.27 -3.81 0)
+			(at 8.89 -3.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5645,71 +5517,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 242.57 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0a5bf19a-7e48-4449-afb1-fa07107498b1")
-		(property "Reference" "#PWR025"
-			(at 242.57 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 242.57 38.735 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 242.57 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 242.57 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f44b7c21-6326-42c4-aa08-e55543fc8edd")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -6240,164 +6047,6 @@
 		)
 	)
 	(symbol
-		(lib_name "MLG1005S2N0BT000_1")
-		(lib_id "Inductors:MLG1005S2N0BT000")
-		(at 231.14 57.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "195e5124-ca5d-4263-94da-c0071bfb9090")
-		(property "Reference" "L2"
-			(at 228.6 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2nH"
-			(at 232.41 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 238.76 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2nH 900mA 0.1nH 0402"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0.1nH"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated_Current" "900mA"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0402"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "TDK"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C76769"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C76769"
-			(at 231.14 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "822f008c-df13-4d50-b559-72b360a986c5")
-		)
-		(pin "2"
-			(uuid "d30e5462-f964-46f3-b468-2d3a4c7a5181")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "L2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDD")
 		(at 114.3 83.82 270)
 		(unit 1)
@@ -6680,71 +6329,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 242.57 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "29acf681-547c-4434-b3df-3c83ede1ad7e")
-		(property "Reference" "#PWR032"
-			(at 242.57 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 242.57 65.405 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 242.57 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 242.57 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a2d48ead-e43d-45ad-8a61-271d7ba2335d")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -7326,164 +6910,6 @@
 		)
 	)
 	(symbol
-		(lib_name "MLG1005S2N0BT000_1")
-		(lib_id "Inductors:MLG1005S2N0BT000")
-		(at 259.08 30.48 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "392c7b2e-9e9c-44c1-9708-9a0b9c46c799")
-		(property "Reference" "L13"
-			(at 256.54 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2nH"
-			(at 260.35 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 266.7 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2nH 900mA 0.1nH 0402"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0.1nH"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated_Current" "900mA"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0402"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "TDK"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C76769"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C76769"
-			(at 259.08 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8b5ed457-27e8-4a13-a344-cd210b1e48c7")
-		)
-		(pin "2"
-			(uuid "687757b8-cd93-476f-ada9-ea63bc566d8e")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "L13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDD")
 		(at 236.22 148.59 0)
 		(unit 1)
@@ -7549,71 +6975,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDD")
-		(at 210.82 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "503b2ef4-935c-46ae-9726-34913bbd5b78")
-		(property "Reference" "#PWR022"
-			(at 210.82 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 210.82 38.735 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 210.82 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "785c8bec-d031-449d-a124-d8dc02b8e5be")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 73.66 19.05 0)
 		(unit 1)
@@ -7673,164 +7034,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "MLG1005S2N0BT000_1")
-		(lib_id "Inductors:MLG1005S2N0BT000")
-		(at 210.82 57.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "531e68c3-2d67-4b9c-b0f7-dbec62d75429")
-		(property "Reference" "L8"
-			(at 208.28 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2nH"
-			(at 212.09 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 218.44 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2nH 900mA 0.1nH 0402"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0.1nH"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated_Current" "900mA"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0402"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "TDK"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C76769"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C76769"
-			(at 210.82 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6d8485ad-051e-4aa2-8473-e5389f02424a")
-		)
-		(pin "2"
-			(uuid "70ea1703-55f8-4aba-8388-53fc33eef8b8")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "L8")
 					(unit 1)
 				)
 			)
@@ -8059,71 +7262,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDD")
-		(at 231.14 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "63587e3f-159e-4933-ac39-c8ca889dee44")
-		(property "Reference" "#PWR023"
-			(at 231.14 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 231.14 38.735 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.14 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 231.14 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "31963b67-28a3-410c-8cac-d744be4b6c25")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "#PWR023")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "GJM1555C1H1R2WB01D_1")
 		(lib_id "Capacitor:GJM1555C1H1R2WB01D")
 		(at 248.92 91.44 0)
@@ -8289,71 +7427,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 210.82 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6e99a848-1fdb-4de2-9cd5-e24ae20ceb5b")
-		(property "Reference" "#PWR031"
-			(at 210.82 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 210.82 65.405 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 210.82 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "563e01c3-1a1a-41ed-9213-5f182cc690e2")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -8825,71 +7898,6 @@
 			(project ""
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 259.08 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "86bb6f73-f668-47b6-afb6-30dd2e7ca10f")
-		(property "Reference" "#PWR034"
-			(at 259.08 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 259.08 38.735 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.08 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 259.08 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "aee449f7-815e-4b58-a29b-20db86ec208c")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -10132,164 +9140,6 @@
 		)
 	)
 	(symbol
-		(lib_name "MLG1005S2N0BT000_1")
-		(lib_id "Inductors:MLG1005S2N0BT000")
-		(at 242.57 30.48 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ae6d93e8-9000-4436-8c3d-0683d87bc8c5")
-		(property "Reference" "L12"
-			(at 240.03 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2nH"
-			(at 243.84 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 250.19 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2nH 900mA 0.1nH 0402"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0.1nH"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated_Current" "900mA"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0402"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "TDK"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C76769"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C76769"
-			(at 242.57 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "403eafdc-bfea-4f82-8aa0-40ee6f3e5d77")
-		)
-		(pin "2"
-			(uuid "9d22e23c-213f-4a2d-b5bf-c368cb516ca4")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "L12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Resistor:0402WGF1001TCE")
 		(at 236.22 144.78 0)
 		(unit 1)
@@ -10652,6 +9502,7 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
@@ -10861,322 +9712,6 @@
 		)
 	)
 	(symbol
-		(lib_name "MLG1005S2N0BT000_1")
-		(lib_id "Inductors:MLG1005S2N0BT000")
-		(at 259.08 57.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c4758b28-ccae-42e1-a0bf-19156a01a093")
-		(property "Reference" "L10"
-			(at 256.54 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2nH"
-			(at 260.35 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 266.7 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2nH 900mA 0.1nH 0402"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0.1nH"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated_Current" "900mA"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0402"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "TDK"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C76769"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C76769"
-			(at 259.08 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "da42d7e5-aa30-4f28-a4dd-d983090b7580")
-		)
-		(pin "2"
-			(uuid "52329e8e-f44a-4df4-b0d4-86bff52a4029")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "L10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "MLG1005S2N0BT000_1")
-		(lib_id "Inductors:MLG1005S2N0BT000")
-		(at 242.57 57.15 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cb9badca-1b6d-4727-a4e5-a7f3cea919b9")
-		(property "Reference" "L9"
-			(at 240.03 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2nH"
-			(at 243.84 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 250.19 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2nH 900mA 0.1nH 0402"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0.1nH"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated_Current" "900mA"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0402"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "TDK"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C76769"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C76769"
-			(at 242.57 57.15 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e08ee3b2-7345-4c1c-a088-439340a1dffc")
-		)
-		(pin "2"
-			(uuid "9df1162b-ef22-4dcc-a8f5-f4e5eb5ed46a")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "L9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDD")
 		(at 231.14 95.25 0)
 		(unit 1)
@@ -11236,71 +9771,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 259.08 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d663c4d9-c4ef-45a1-a3fa-2310ffcfbeee")
-		(property "Reference" "#PWR033"
-			(at 259.08 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 259.08 65.405 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.08 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 259.08 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e070868c-2bd2-49ab-8cb7-68b6ee76baae")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -11973,164 +10443,6 @@
 		)
 	)
 	(symbol
-		(lib_name "MLG1005S2N0BT000_1")
-		(lib_id "Inductors:MLG1005S2N0BT000")
-		(at 231.14 30.48 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "dd5df873-e544-4953-8e8a-02cf38b4879c")
-		(property "Reference" "L11"
-			(at 228.6 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2nH"
-			(at 232.41 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 238.76 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2nH 900mA 0.1nH 0402"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0.1nH"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated_Current" "900mA"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0402"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "TDK"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C76769"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C76769"
-			(at 231.14 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "88a51c1b-b04b-44ce-acad-946ee83aa088")
-		)
-		(pin "2"
-			(uuid "8ecdeae8-53d1-41a0-ab36-df774d9edd9e")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "L11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Capacitor:CL05A106MP5NUNC")
 		(at 58.42 22.86 0)
 		(unit 1)
@@ -12548,229 +10860,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "MLG1005S2N0BT000_1")
-		(lib_id "Inductors:MLG1005S2N0BT000")
-		(at 210.82 30.48 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e7ce88e7-f6f0-43d9-ad94-c4ea4621b9d4")
-		(property "Reference" "L1"
-			(at 208.28 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2nH"
-			(at 212.09 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 218.44 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2nH 900mA 0.1nH 0402"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0.1nH"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated_Current" "900mA"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint_Name" "0402"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "TDK"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C76769"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C76769"
-			(at 210.82 30.48 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7e8ddf73-db65-4d36-be0b-568cb45e0791")
-		)
-		(pin "2"
-			(uuid "5b1bb2de-d707-489e-a268-cf74f686baba")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 231.14 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f728c311-8506-4384-8e38-0dc232745603")
-		(property "Reference" "#PWR024"
-			(at 231.14 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 231.14 65.405 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.14 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 231.14 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "644ddae6-1a33-4dfb-9e64-f3f1c1063081")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "#PWR024")
 					(unit 1)
 				)
 			)

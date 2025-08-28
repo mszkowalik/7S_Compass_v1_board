@@ -1533,16 +1533,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 153.67) (xy 238.76 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28982fdd-0363-4689-9912-381bc56b4331")
-	)
-	(wire
-		(pts
 			(xy 34.29 33.02) (xy 41.91 33.02)
 		)
 		(stroke
@@ -1760,16 +1750,6 @@
 			(type default)
 		)
 		(uuid "499cdc75-95aa-420e-9dea-5b82318f2b66")
-	)
-	(wire
-		(pts
-			(xy 259.08 151.13) (xy 261.62 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cd2d487-cd63-423d-8189-7ea3a04e7385")
 	)
 	(wire
 		(pts
@@ -2490,16 +2470,6 @@
 			(type default)
 		)
 		(uuid "b5635670-6188-491b-a58f-ae85792239ff")
-	)
-	(wire
-		(pts
-			(xy 232.41 151.13) (xy 238.76 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b57b3173-bb7d-4aef-9f82-4d595cde0984")
 	)
 	(wire
 		(pts
@@ -3491,16 +3461,6 @@
 		)
 		(uuid "f86d4d76-5dcb-4efa-8147-53f1f8252e4f")
 	)
-	(label "VLED"
-		(at 232.41 151.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f9ae0467-ef9e-44e3-9a64-ba06c83e4747")
-	)
 	(hierarchical_label "LED_DIN"
 		(shape input)
 		(at 25.4 54.61 180)
@@ -4303,124 +4263,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
 					(reference "U40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ICs:WS2812E-1313")
-		(at 248.92 152.4 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0c3c457d-b683-4f78-854b-26136dc07b36")
-		(property "Reference" "U54"
-			(at 242.57 147.828 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812"
-			(at 248.92 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "7Sigma:LED-SMD_4P-L1.3-W1.3-P0.80_WS2812E-1313"
-			(at 248.92 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2402291527_Worldsemi-WS2812E-1313_C5446700.pdf"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Serial RGB LED"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "Worldsemi"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "WS2812E-1313"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C5446700"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C5446700"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0edd35ad-75c9-449b-8cf9-700deddde285")
-		)
-		(pin "4"
-			(uuid "0860a27a-2852-4fb8-b835-02a2312972b5")
-		)
-		(pin "3"
-			(uuid "9401491a-e561-472b-ae4d-c614a8eaea0b")
-		)
-		(pin "2"
-			(uuid "372cb699-409f-4e0e-9bd8-ab14fd4dbac1")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
-					(reference "U54")
 					(unit 1)
 				)
 			)
@@ -5259,71 +5101,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
 					(reference "U33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 261.62 151.13 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "24b9d5f2-5cbe-462f-b351-c1d12ff32f0f")
-		(property "Reference" "#PWR034"
-			(at 261.62 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 261.62 147.955 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 261.62 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 261.62 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 261.62 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "381490d6-6a1a-41cb-98e5-6023f65f67e1")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
-					(reference "#PWR034")
 					(unit 1)
 				)
 			)

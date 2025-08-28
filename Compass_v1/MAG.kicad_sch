@@ -827,7 +827,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(property "Footprint" "7Sigma:R_0402_1005Metric"
 				(at -1.778 0 90)
 				(effects
 					(font
@@ -1236,16 +1236,16 @@
 		)
 	)
 	(junction
+		(at 157.48 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6315654c-b63b-4bb0-b044-c5d76ea9439f")
+	)
+	(junction
 		(at 109.22 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72bbebe1-a923-4be9-b264-05a0c542e441")
-	)
-	(junction
-		(at 156.21 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d5f3aa6c-4ea1-4134-8572-1f31b1cb2981")
 	)
 	(no_connect
 		(at 111.76 83.82)
@@ -1253,7 +1253,27 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 88.9) (xy 96.52 88.9)
+			(xy 157.48 76.2) (xy 157.48 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12c1ef0e-ad28-4fca-9137-a298d82e35e0")
+	)
+	(wire
+		(pts
+			(xy 170.18 76.2) (xy 170.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27271a6b-f20c-46bd-a9e6-8cfe45e63a9a")
+	)
+	(wire
+		(pts
+			(xy 111.76 88.9) (xy 92.71 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1263,7 +1283,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 88.9) (xy 96.52 90.17)
+			(xy 92.71 88.9) (xy 92.71 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1273,33 +1293,23 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 91.44) (xy 162.56 91.44)
+			(xy 152.4 83.82) (xy 180.34 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a3e85ff-e664-4e64-8b75-6de6c1cf6ae9")
+	)
+	(wire
+		(pts
+			(xy 152.4 91.44) (xy 163.83 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4d77e684-5d66-4572-93b9-9f1d1d27a38c")
-	)
-	(wire
-		(pts
-			(xy 162.56 91.44) (xy 162.56 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f825493-340b-457c-9e3e-92f92d6256be")
-	)
-	(wire
-		(pts
-			(xy 170.18 83.82) (xy 152.4 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60883804-a03f-4915-8296-1a14ea07afdd")
 	)
 	(wire
 		(pts
@@ -1313,16 +1323,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 95.25) (xy 176.53 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "732c831f-300b-4286-8ee9-576fe1636c59")
-	)
-	(wire
-		(pts
 			(xy 109.22 93.98) (xy 109.22 91.44)
 		)
 		(stroke
@@ -1333,23 +1333,13 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 93.98) (xy 180.34 93.98)
+			(xy 152.4 93.98) (xy 157.48 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "83daa654-aae5-48f8-b3e5-bafc5e85c429")
-	)
-	(wire
-		(pts
-			(xy 168.91 88.9) (xy 168.91 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9479d89d-7506-40d9-9790-a7e2f435bd99")
 	)
 	(wire
 		(pts
@@ -1363,6 +1353,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 76.2) (xy 163.83 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bac11ddd-51b4-4be8-b3e4-ab74b415cdc7")
+	)
+	(wire
+		(pts
 			(xy 109.22 91.44) (xy 106.68 91.44)
 		)
 		(stroke
@@ -1373,23 +1373,23 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 93.98) (xy 156.21 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bff634cf-66ef-4d23-a66d-d08b9f46dbb6")
-	)
-	(wire
-		(pts
-			(xy 152.4 88.9) (xy 168.91 88.9)
+			(xy 152.4 88.9) (xy 170.18 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ca80d6ad-c7ad-4501-b6d6-6fa033a4d6ba")
+	)
+	(wire
+		(pts
+			(xy 177.8 76.2) (xy 177.8 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cccb80b1-0e3b-4125-9218-18cab91f4e39")
 	)
 	(wire
 		(pts
@@ -1403,7 +1403,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 86.36) (xy 176.53 86.36)
+			(xy 152.4 86.36) (xy 177.8 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1413,33 +1413,13 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 93.98) (xy 156.21 95.25)
+			(xy 157.48 93.98) (xy 180.34 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fb2e4843-6fad-4702-9393-807423770953")
-	)
-	(label "MAG_SCL"
-		(at 93.98 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa119ef7-bcb6-49bb-bb7b-25c1fe72e7cf")
-	)
-	(label "MAG_SDA"
-		(at 170.18 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d1e34a89-0ab1-40ab-99f2-3b9a8f86cdeb")
+		(uuid "fe809a1a-0e75-4f12-9d27-f1752fe7dafd")
 	)
 	(hierarchical_label "MAG_SCL"
 		(shape bidirectional)
@@ -1465,7 +1445,7 @@
 	)
 	(hierarchical_label "MAG_SDA"
 		(shape bidirectional)
-		(at 170.18 83.82 0)
+		(at 180.34 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1541,7 +1521,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 176.53 102.87 180)
+		(at 177.8 68.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1549,7 +1529,7 @@
 		(dnp no)
 		(uuid "0cb69e1c-40dd-40a7-a8f9-ef6dd67b176f")
 		(property "Reference" "#PWR0123"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1558,7 +1538,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 176.53 106.426 0)
+			(at 177.8 65.024 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1566,7 +1546,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 102.87 0)
+			(at 177.8 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1575,7 +1555,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 102.87 0)
+			(at 177.8 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1584,7 +1564,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 176.53 102.87 0)
+			(at 177.8 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1606,7 +1586,7 @@
 	)
 	(symbol
 		(lib_id "Capacitor:CL05B104KO5NNNC")
-		(at 96.52 93.98 0)
+		(at 92.71 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1614,7 +1594,7 @@
 		(dnp no)
 		(uuid "21b64ccd-6a12-4f3e-b034-6d9a72d94054")
 		(property "Reference" "C22"
-			(at 96.774 91.948 0)
+			(at 92.964 91.948 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -1624,7 +1604,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 96.774 96.012 0)
+			(at 92.964 96.012 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -1634,7 +1614,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 97.4852 97.79 0)
+			(at 93.6752 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1643,7 +1623,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1652,7 +1632,7 @@
 			)
 		)
 		(property "Description" "100nF 16V 10% 0402"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1661,7 +1641,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 95.25 95.504 0)
+			(at 91.44 95.504 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -1670,7 +1650,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 95.25 96.52 0)
+			(at 91.44 96.52 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -1679,7 +1659,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1688,7 +1668,7 @@
 			)
 		)
 		(property "Footprint_Name" "0402"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1697,7 +1677,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Samsung Electro-Mechanics"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1706,7 +1686,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "CL05B104KO5NNNC"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1715,7 +1695,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1724,7 +1704,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C1525"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1733,7 +1713,7 @@
 			)
 		)
 		(property "LCSC Part" "C1525"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1742,7 +1722,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic Part"
-			(at 96.52 93.98 0)
+			(at 92.71 93.98 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1767,8 +1747,8 @@
 	)
 	(symbol
 		(lib_id "Resistor:0402WGF1003TCE")
-		(at 176.53 99.06 0)
-		(mirror x)
+		(at 177.8 72.39 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1776,7 +1756,7 @@
 		(dnp no)
 		(uuid "2cb813a2-0d24-42f7-ade9-138910732c1e")
 		(property "Reference" "R5"
-			(at 178.562 99.06 90)
+			(at 175.768 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1784,7 +1764,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 175.006 99.06 90)
+			(at 179.324 72.39 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -1792,8 +1772,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 174.752 99.06 90)
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
+			(at 179.578 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1802,7 +1782,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1811,7 +1791,7 @@
 			)
 		)
 		(property "Description" "100K 63mW 1% 0402"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1820,7 +1800,7 @@
 			)
 		)
 		(property "Power" "63mW"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1829,7 +1809,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1838,7 +1818,7 @@
 			)
 		)
 		(property "Footprint_Name" "0402"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1847,7 +1827,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Uni-Royal"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1856,7 +1836,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "0402WGF1003TCE"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1865,7 +1845,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1874,7 +1854,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C25741"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1883,7 +1863,7 @@
 			)
 		)
 		(property "LCSC Part" "C25741"
-			(at 176.53 99.06 0)
+			(at 177.8 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -1908,7 +1888,8 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 168.91 102.87 180)
+		(at 170.18 68.58 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1916,7 +1897,7 @@
 		(dnp no)
 		(uuid "3912bbfa-fd53-4e6f-a294-ba815d783a8a")
 		(property "Reference" "#PWR052"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1925,7 +1906,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 168.91 106.426 0)
+			(at 170.18 65.024 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1933,7 +1914,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 102.87 0)
+			(at 170.18 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1942,7 +1923,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 102.87 0)
+			(at 170.18 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1951,7 +1932,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 168.91 102.87 0)
+			(at 170.18 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1973,7 +1954,8 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 156.21 102.87 180)
+		(at 157.48 68.58 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1981,7 +1963,7 @@
 		(dnp no)
 		(uuid "3f10e538-34e4-4363-bb13-bff5fe29a0ec")
 		(property "Reference" "#PWR0124"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1990,7 +1972,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 156.21 106.426 0)
+			(at 157.48 65.024 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1998,7 +1980,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 102.87 0)
+			(at 157.48 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2007,7 +1989,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 102.87 0)
+			(at 157.48 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2016,7 +1998,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 156.21 102.87 0)
+			(at 157.48 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2190,8 +2172,7 @@
 	)
 	(symbol
 		(lib_id "Resistor:0402WGF1003TCE")
-		(at 168.91 99.06 0)
-		(mirror x)
+		(at 170.18 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2199,7 +2180,7 @@
 		(dnp no)
 		(uuid "846b2333-468e-4014-9cb9-206c428fcc68")
 		(property "Reference" "R8"
-			(at 170.942 99.06 90)
+			(at 172.212 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2207,7 +2188,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 167.386 99.06 90)
+			(at 168.656 72.39 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -2215,8 +2196,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 167.132 99.06 90)
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
+			(at 168.402 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2225,7 +2206,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2234,7 +2215,7 @@
 			)
 		)
 		(property "Description" "100K 63mW 1% 0402"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2243,7 +2224,7 @@
 			)
 		)
 		(property "Power" "63mW"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2252,7 +2233,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2261,7 +2242,7 @@
 			)
 		)
 		(property "Footprint_Name" "0402"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2270,7 +2251,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Uni-Royal"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2279,7 +2260,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "0402WGF1003TCE"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2288,7 +2269,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2297,7 +2278,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C25741"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2306,7 +2287,7 @@
 			)
 		)
 		(property "LCSC Part" "C25741"
-			(at 168.91 99.06 0)
+			(at 170.18 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2473,8 +2454,7 @@
 	)
 	(symbol
 		(lib_id "Resistor:0402WGF1003TCE")
-		(at 162.56 99.06 0)
-		(mirror x)
+		(at 163.83 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2482,7 +2462,7 @@
 		(dnp no)
 		(uuid "a6110499-cee8-44a6-94a4-b06fc7964b36")
 		(property "Reference" "R7"
-			(at 164.592 99.06 90)
+			(at 165.862 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2490,7 +2470,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 161.036 99.06 90)
+			(at 162.306 72.39 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -2498,8 +2478,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 160.782 99.06 90)
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
+			(at 162.052 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2508,7 +2488,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2517,7 +2497,7 @@
 			)
 		)
 		(property "Description" "100K 63mW 1% 0402"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2526,7 +2506,7 @@
 			)
 		)
 		(property "Power" "63mW"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2535,7 +2515,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2544,7 +2524,7 @@
 			)
 		)
 		(property "Footprint_Name" "0402"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2553,7 +2533,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Uni-Royal"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2562,7 +2542,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "0402WGF1003TCE"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2571,7 +2551,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2580,7 +2560,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C25741"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2589,7 +2569,7 @@
 			)
 		)
 		(property "LCSC Part" "C25741"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2632,7 +2612,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 103.124 91.44 0)
+			(at 101.092 91.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2680,7 +2660,8 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 162.56 102.87 180)
+		(at 163.83 68.58 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2688,7 +2669,7 @@
 		(dnp no)
 		(uuid "b02f7535-f12e-4045-b282-5d0871c330f5")
 		(property "Reference" "#PWR044"
-			(at 162.56 99.06 0)
+			(at 163.83 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2697,7 +2678,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 162.56 106.426 0)
+			(at 163.83 65.024 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2705,7 +2686,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 102.87 0)
+			(at 163.83 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2714,7 +2695,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 102.87 0)
+			(at 163.83 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2723,7 +2704,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 162.56 102.87 0)
+			(at 163.83 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2745,7 +2726,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 96.52 97.79 0)
+		(at 92.71 97.79 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2753,7 +2734,7 @@
 		(dnp no)
 		(uuid "c2b05fe8-2c74-4fb4-859d-5d0f2a4d7c27")
 		(property "Reference" "#PWR0125"
-			(at 96.52 104.14 0)
+			(at 92.71 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2762,7 +2743,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 96.52 100.965 0)
+			(at 92.71 100.965 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2770,7 +2751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 97.79 0)
+			(at 92.71 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2779,7 +2760,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 97.79 0)
+			(at 92.71 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2788,7 +2769,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 96.52 97.79 0)
+			(at 92.71 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2810,8 +2791,7 @@
 	)
 	(symbol
 		(lib_id "Resistor:0402WGF1003TCE")
-		(at 156.21 99.06 0)
-		(mirror x)
+		(at 157.48 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2819,7 +2799,7 @@
 		(dnp no)
 		(uuid "c67858d0-e6e4-4b14-aef5-10b335de69f8")
 		(property "Reference" "R6"
-			(at 158.242 99.06 90)
+			(at 159.512 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2827,7 +2807,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 154.686 99.06 90)
+			(at 155.956 72.39 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -2835,8 +2815,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 154.432 99.06 90)
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
+			(at 155.702 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2845,7 +2825,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2854,7 +2834,7 @@
 			)
 		)
 		(property "Description" "100K 63mW 1% 0402"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2863,7 +2843,7 @@
 			)
 		)
 		(property "Power" "63mW"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2872,7 +2852,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2881,7 +2861,7 @@
 			)
 		)
 		(property "Footprint_Name" "0402"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2890,7 +2870,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Uni-Royal"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2899,7 +2879,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "0402WGF1003TCE"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2908,7 +2888,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2917,7 +2897,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C25741"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2926,7 +2906,7 @@
 			)
 		)
 		(property "LCSC Part" "C25741"
-			(at 156.21 99.06 0)
+			(at 157.48 72.39 0)
 			(effects
 				(font
 					(size 1 1)

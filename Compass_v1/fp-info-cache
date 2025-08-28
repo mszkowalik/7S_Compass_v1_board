@@ -1,4 +1,11 @@
-26228806175769269
+26295545154989325
+7Sigma
+ANT-SMD_L10.0-W3.0
+
+
+0
+2
+2
 7Sigma
 ANT-TH_L9.0-W9.0_BWGNSCNX9-9W2
 
@@ -7,9 +14,51 @@ ANT-TH_L9.0-W9.0_BWGNSCNX9-9W2
 1
 1
 7Sigma
+ANT_3PIN_1206_3216Metric
+Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator
+resistor
+0
+3
+2
+7Sigma
 ANT_1206_3216Metric
 Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator
 resistor
+0
+2
+2
+7Sigma
+BAT-TH_HU2032-LF
+
+
+0
+3
+3
+7Sigma
+CP_Elec_6.3x7.7
+SMD capacitor, aluminum electrolytic, Nichicon, 6.3x7.7mm
+capacitor electrolytic
+0
+2
+2
+7Sigma
+C_0402_1005Metric
+Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator
+capacitor
+0
+2
+2
+7Sigma
+C_0805_2012Metric
+Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator
+capacitor
+0
+2
+2
+7Sigma
+C_1210_3225Metric
+Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator
+capacitor
 0
 2
 2
@@ -21,12 +70,33 @@ DFN-6_1.6x1mm-P0.55mm
 6
 6
 7Sigma
+D_0402_1005Metric
+Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator
+diode
+0
+2
+2
+7Sigma
+FUSE-TH_L24.4-W9.4-P22.60
+
+
+0
+2
+2
+7Sigma
 Kinghelm_KH5220-A36
 Kinghelm_KH5220-A36
 antenna
 0
 2
 2
+7Sigma
+LCC-LGA-102_L22.0-W17.0_FM660
+
+
+0
+102
+102
 7Sigma
 LED-SMD_3P-L3.5-W3.5-R-RD-C
 
@@ -56,12 +126,47 @@ LGA-97_L10.5-W8.3-P0.60-TL
 97
 97
 7Sigma
+L_0402_1005Metric
+Inductor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator
+inductor
+0
+2
+2
+7Sigma
+L_Changjiang_FTC404030S
+Inductor, Changjiang, FTC404030S, 4.1x4.1x3.0mm, (http://www.cjiang.com.cn/Pr_download_id_1117.html), generated with kicad-footprint-generator gen_inductor.py
+cjiang ftc molded power shielded
+0
+2
+2
+7Sigma
+L_Murata_DFE201610P
+Inductor, Murata, DFE201610P, 2.0x1.6x1.0mm, (https://www.murata.com/~/media/webrenewal/products/inductor/chip/tokoproducts/wirewoundmetalalloychiptype/m_dfe201610p.ashx), generated with kicad-footprint-generator gen_inductor.py
+power chip flatwire
+0
+2
+2
+7Sigma
 MIC-SMD_5P-L3.0-W4.0-P0.85-BL
 
 
 0
 8
 5
+7Sigma
+NID65_MWU
+
+NID65-12 
+0
+11
+11
+7Sigma
+NID65_MWU_Horizontal
+
+NID65-12 
+0
+11
+11
 7Sigma
 PhoenixContact_DMCV_1,5_12-GF-3.5_1x12_P3.50mm_Vertical_ThreadedFlange
 Generic Phoenix Contact connector footprint for: MCV_1,5/12-GF-3.5; number of pins: 12; pin pitch: 3.50mm; Vertical; threaded flange || order number: 1843321 8A 160V
@@ -77,12 +182,40 @@ Quectel GPS L76 L76-L
 18
 18
 7Sigma
+RJ45-TH_R-RJ45R08P-A004
+
+
+0
+10
+8
+7Sigma
 RJ45_CKMTW_R-RJ45S08P-B000
 1 port ethernet throughhole connector
 RJ45 ethernet 8p8c
 0
 10
 9
+7Sigma
+R_0402_1005Metric
+Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator
+resistor
+0
+2
+2
+7Sigma
+R_0805_2012Metric
+Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator
+resistor
+0
+2
+2
+7Sigma
+SMA-TH_BWSMA-KE-Z001
+
+
+0
+5
+2
 7Sigma
 SMD_BD5.6-L5.6-W5.6-D3.6
 
@@ -112,6 +245,13 @@ SW-SMD_4P-L3.0-W2.6-P1.80-LS3.4-TL
 4
 4
 7Sigma
+SW-SMD_4P-L4.2-W3.2-P2.15-LS4.5
+
+
+0
+4
+4
+7Sigma
 SW-SMD_TS24CA
 
 
@@ -126,6 +266,20 @@ Tactile Switch
 4
 2
 7Sigma
+TSOP-6_1.65x3.05mm_P0.95mm
+TSOP-6 package (comparable to TSOT-23), https://www.vishay.com/docs/71200/71200.pdf
+Jedec MO-193C TSOP-6L
+0
+6
+6
+7Sigma
+USB-B-TH_USB-B01
+
+
+0
+6
+6
+7Sigma
 USB_C_Receptacle_G-Switch_GT-USB-7010ASV
 USB Type C, right-angle, SMT, https://datasheet.lcsc.com/lcsc/2204071530_G-Switch-GT-USB-7010ASV_C2988369.pdf
 USB C Type-C Receptacle SMD
@@ -134,6 +288,13 @@ USB C Type-C Receptacle SMD
 17
 7Sigma
 USON-8_L3.0-W2.0-P0.50-BL-EP
+
+
+0
+9
+9
+7Sigma
+V-DFN3020-13-A_L3.0-W2.0-P0.45-BL-EP_AP6335X
 
 
 0
@@ -160,6 +321,13 @@ XCVR_LC76G
 0
 28
 28
+7Sigma
+ublox_ZED
+ublox ZED-F9, https://www.u-blox.com/sites/default/files/ZED-F9P_DataSheet_%28UBX-17051259%29.pdf
+GPS GNSS ublox ZED
+0
+102
+102
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -104300,6 +104468,13 @@ Varistor VF
 2
 2
 easyeda2kicad
+ANT-SMD_L3.2-W1.6-2
+
+
+0
+2
+2
+easyeda2kicad
 ANT-TH_L9.0-W9.0_BWGNSCNX9-9W2
 
 
@@ -104321,7 +104496,21 @@ C0805
 2
 2
 easyeda2kicad
+CAP-SMD_BD6.3-L6.6-W6.6-FD
+
+
+0
+2
+2
+easyeda2kicad
 CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD
+
+
+0
+2
+2
+easyeda2kicad
+CAP-SMD_BD10.0-L10.3-W10.3-FD
 
 
 0
@@ -104377,12 +104566,26 @@ HVSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL-EP
 11
 11
 easyeda2kicad
+IND-SMD_L4.1-W4.1_SPM40XX
+
+
+0
+2
+2
+easyeda2kicad
 IND-SMD_L5.8-W5.2
 
 
 0
 2
 2
+easyeda2kicad
+LCC-LGA-102_L22.0-W17.0_FM660
+
+
+0
+102
+102
 easyeda2kicad
 LED-SMD_3P-L3.5-W3.5-R-RD-C
 
@@ -104440,6 +104643,13 @@ MIC-SMD_5P-L3.0-W4.0-P0.85-BL
 8
 5
 easyeda2kicad
+PG-TDSON-8_L5.0-W6.0-P1.27-BL-EP
+
+
+0
+9
+8
+easyeda2kicad
 R0402
 
 
@@ -104461,7 +104671,21 @@ R1206
 2
 2
 easyeda2kicad
+SMA-TH_BWSMA-KE-Z001
+
+
+0
+5
+5
+easyeda2kicad
 SMA_L4.3-W2.5-LS5.0-RD
+
+
+0
+2
+2
+easyeda2kicad
+SMA_L4.4-W2.6-LS5.0-BI
 
 
 0
@@ -104488,6 +104712,13 @@ SOD-323_L1.8-W1.3-LS2.5-RD
 0
 2
 2
+easyeda2kicad
+SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL
+
+
+0
+8
+8
 easyeda2kicad
 SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL
 
@@ -104524,6 +104755,13 @@ SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR
 3
 3
 easyeda2kicad
+SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL
+
+
+0
+5
+5
+easyeda2kicad
 SOT-23_L2.9-W1.3-P1.90-LS2.4-BR
 
 
@@ -104552,12 +104790,33 @@ SW-SMD_4P-L3.0-W2.6-P1.80-LS3.4-TL
 4
 4
 easyeda2kicad
+SW-SMD_4P-L4.2-W3.2-P2.15-LS4.5
+
+
+0
+4
+4
+easyeda2kicad
 SW-SMD_TS24CA
 
 
 0
 6
 4
+easyeda2kicad
+TSOP-6_L3.0-W1.5-P0.95-LS2.8-BL
+
+
+0
+6
+6
+easyeda2kicad
+TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL
+
+
+0
+20
+20
 easyeda2kicad
 USB-3.1-SMD_U262-161N-4BVC11
 
@@ -104567,6 +104826,13 @@ USB-3.1-SMD_U262-161N-4BVC11
 13
 easyeda2kicad
 USON-8_L3.0-W2.0-P0.50-BL-EP
+
+
+0
+9
+9
+easyeda2kicad
+V-DFN3020-13-A_L3.0-W2.0-P0.45-BL-EP_AP6335X
 
 
 0

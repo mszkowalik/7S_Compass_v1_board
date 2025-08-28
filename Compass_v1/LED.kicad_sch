@@ -487,7 +487,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(property "Footprint" "7Sigma:R_0402_1005Metric"
 				(at -1.778 0 90)
 				(effects
 					(font
@@ -1343,16 +1343,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 151.13) (xy 227.33 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08a99285-5122-4ade-bc42-4f7eb835e369")
-	)
-	(wire
-		(pts
 			(xy 232.41 134.62) (xy 238.76 134.62)
 		)
 		(stroke
@@ -1453,6 +1443,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 151.13) (xy 227.33 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a467847-6e40-486e-b03a-22c71e2db4fa")
+	)
+	(wire
+		(pts
 			(xy 41.91 40.64) (xy 41.91 33.02)
 		)
 		(stroke
@@ -1530,6 +1530,16 @@
 			(type default)
 		)
 		(uuid "27dac5ae-adca-4fc4-915c-9d0fea01a8f9")
+	)
+	(wire
+		(pts
+			(xy 224.79 153.67) (xy 238.76 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28982fdd-0363-4689-9912-381bc56b4331")
 	)
 	(wire
 		(pts
@@ -1623,6 +1633,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 151.13) (xy 170.18 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "340f5e1a-8b3d-4dd0-ad65-73c9384a6808")
+	)
+	(wire
+		(pts
 			(xy 53.34 85.09) (xy 55.88 85.09)
 		)
 		(stroke
@@ -1703,16 +1723,6 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 151.13) (xy 261.62 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4287a6a5-230a-4e24-9192-3e661265992d")
-	)
-	(wire
-		(pts
 			(xy 224.79 134.62) (xy 227.33 134.62)
 		)
 		(stroke
@@ -1750,6 +1760,16 @@
 			(type default)
 		)
 		(uuid "499cdc75-95aa-420e-9dea-5b82318f2b66")
+	)
+	(wire
+		(pts
+			(xy 259.08 151.13) (xy 261.62 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cd2d487-cd63-423d-8189-7ea3a04e7385")
 	)
 	(wire
 		(pts
@@ -1883,16 +1903,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 151.13) (xy 193.04 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62696ef4-cf9f-46ad-998d-12ea86ce1a0b")
-	)
-	(wire
-		(pts
 			(xy 121.92 85.09) (xy 124.46 85.09)
 		)
 		(stroke
@@ -2023,16 +2033,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 153.67) (xy 238.76 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "788ba216-7534-4c9d-93b6-21752dc5b2a3")
-	)
-	(wire
-		(pts
 			(xy 95.25 68.58) (xy 101.6 68.58)
 		)
 		(stroke
@@ -2133,6 +2133,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 153.67) (xy 204.47 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85d1df58-9ea3-4551-a8c8-7afb5ca71056")
+	)
+	(wire
+		(pts
 			(xy 198.12 101.6) (xy 204.47 101.6)
 		)
 		(stroke
@@ -2213,16 +2223,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 153.67) (xy 170.18 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f918fe4-c858-48e9-9ff8-360c335de3eb")
-	)
-	(wire
-		(pts
 			(xy 129.54 52.07) (xy 135.89 52.07)
 		)
 		(stroke
@@ -2240,16 +2240,6 @@
 			(type default)
 		)
 		(uuid "90b71d35-5d76-403a-b417-ba738a887323")
-	)
-	(wire
-		(pts
-			(xy 190.5 153.67) (xy 204.47 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90dfc240-4302-468a-94af-7a2db766f252")
 	)
 	(wire
 		(pts
@@ -2323,6 +2313,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 153.67) (xy 170.18 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "956b7763-dd49-440c-89a7-257a750b7e91")
+	)
+	(wire
+		(pts
 			(xy 121.92 52.07) (xy 124.46 52.07)
 		)
 		(stroke
@@ -2360,16 +2360,6 @@
 			(type default)
 		)
 		(uuid "9f52ca7a-092b-4d92-af9c-fb0fe696e9e7")
-	)
-	(wire
-		(pts
-			(xy 232.41 151.13) (xy 238.76 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f6e6cf1-0af2-4da1-ad48-98eaacbf11d7")
 	)
 	(wire
 		(pts
@@ -2503,6 +2493,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 151.13) (xy 238.76 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b57b3173-bb7d-4aef-9f82-4d595cde0984")
+	)
+	(wire
+		(pts
 			(xy 156.21 134.62) (xy 158.75 134.62)
 		)
 		(stroke
@@ -2520,6 +2520,16 @@
 			(type default)
 		)
 		(uuid "b90d55e3-175a-4e67-83ce-aa1a46049511")
+	)
+	(wire
+		(pts
+			(xy 190.5 151.13) (xy 193.04 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b91b9b65-4bd0-45ad-bac3-f1efb3dbeb75")
 	)
 	(wire
 		(pts
@@ -2570,16 +2580,6 @@
 			(type default)
 		)
 		(uuid "bedf49b1-a403-438e-bd08-574609c44c38")
-	)
-	(wire
-		(pts
-			(xy 198.12 151.13) (xy 204.47 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0f32eff-ac6c-4333-9af2-aca137195d06")
 	)
 	(wire
 		(pts
@@ -2903,6 +2903,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 151.13) (xy 204.47 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f13c0132-683d-46f2-9a1b-3bdfbddeda99")
+	)
+	(wire
+		(pts
 			(xy 259.08 85.09) (xy 261.62 85.09)
 		)
 		(stroke
@@ -2970,16 +2980,6 @@
 			(type default)
 		)
 		(uuid "f809aa34-1b1c-41ea-95b8-7f76960d26cb")
-	)
-	(wire
-		(pts
-			(xy 163.83 151.13) (xy 170.18 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa21846c-8ca2-4e3e-93e6-593b2ba63025")
 	)
 	(wire
 		(pts
@@ -3062,6 +3062,16 @@
 		(uuid "18904b32-4eb1-410d-afa6-c1295eab58db")
 	)
 	(label "VLED"
+		(at 163.83 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "18dd3af8-4ca1-4c16-a524-a247f9583a7d")
+	)
+	(label "VLED"
 		(at 63.5 25.4 180)
 		(effects
 			(font
@@ -3140,26 +3150,6 @@
 			(justify left bottom)
 		)
 		(uuid "5f68b9f4-b288-40d9-8d24-0825077f045e")
-	)
-	(label "VLED"
-		(at 232.41 151.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "61674d9e-a743-4d6f-95ab-317eb479d2b6")
-	)
-	(label "VLED"
-		(at 163.83 151.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "618456f8-0168-46d0-85a2-d6deadcd3bae")
 	)
 	(label "VLED"
 		(at 232.41 118.11 0)
@@ -3292,16 +3282,6 @@
 		(uuid "986368b6-870d-4779-b828-a01c1a7340a6")
 	)
 	(label "VLED"
-		(at 198.12 151.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9971d4f0-6faf-4114-b472-e306187abaf5")
-	)
-	(label "VLED"
 		(at 129.54 101.6 0)
 		(effects
 			(font
@@ -3370,6 +3350,16 @@
 			(justify left bottom)
 		)
 		(uuid "ae6382d9-f669-4ea4-8f53-f9ef7333c8d6")
+	)
+	(label "VLED"
+		(at 198.12 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b50903f3-d9d3-45b1-abe4-a61ce2c46474")
 	)
 	(label "VLED"
 		(at 198.12 52.07 0)
@@ -3501,7 +3491,17 @@
 		)
 		(uuid "f86d4d76-5dcb-4efa-8147-53f1f8252e4f")
 	)
-	(hierarchical_label "LEN_DIN"
+	(label "VLED"
+		(at 232.41 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9ae0467-ef9e-44e3-9a64-ba06c83e4747")
+	)
+	(hierarchical_label "LED_DIN"
 		(shape input)
 		(at 25.4 54.61 180)
 		(effects
@@ -3512,7 +3512,7 @@
 		)
 		(uuid "82f62cab-e85c-42dc-8dd1-1d2417f2e2d7")
 	)
-	(hierarchical_label "LEN_nEN"
+	(hierarchical_label "LED_nEN"
 		(shape input)
 		(at 25.4 40.64 180)
 		(effects
@@ -4309,6 +4309,124 @@
 		)
 	)
 	(symbol
+		(lib_id "ICs:WS2812E-1313")
+		(at 248.92 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0c3c457d-b683-4f78-854b-26136dc07b36")
+		(property "Reference" "U54"
+			(at 242.57 147.828 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812"
+			(at 252.476 147.574 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "7Sigma:LED-SMD_4P-L1.3-W1.3-P0.80_WS2812E-1313"
+			(at 248.92 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2402291527_Worldsemi-WS2812E-1313_C5446700.pdf"
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Serial RGB LED"
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Worldsemi"
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "WS2812E-1313"
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C5446700"
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C5446700"
+			(at 248.92 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0edd35ad-75c9-449b-8cf9-700deddde285")
+		)
+		(pin "4"
+			(uuid "0860a27a-2852-4fb8-b835-02a2312972b5")
+		)
+		(pin "3"
+			(uuid "9401491a-e561-472b-ae4d-c614a8eaea0b")
+		)
+		(pin "2"
+			(uuid "372cb699-409f-4e0e-9bd8-ab14fd4dbac1")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
+					(reference "U54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at 90.17 151.13 180)
 		(unit 1)
@@ -4486,71 +4604,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
 					(reference "U47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 193.04 151.13 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0fe9e6b7-8ddd-4f5c-aaf7-53d41c03125a")
-		(property "Reference" "#PWR0119"
-			(at 193.04 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 193.04 147.955 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 193.04 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 193.04 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fe05e9bd-5444-4631-910e-858d72eb23db")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
-					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -4977,124 +5030,6 @@
 	)
 	(symbol
 		(lib_id "ICs:WS2812E-1313")
-		(at 180.34 152.4 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1a097df1-4ccf-4173-a3fd-217bbedc8030")
-		(property "Reference" "U52"
-			(at 173.99 147.828 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812"
-			(at 183.896 147.574 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "7Sigma:LED-SMD_4P-L1.3-W1.3-P0.80_WS2812E-1313"
-			(at 180.34 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2402291527_Worldsemi-WS2812E-1313_C5446700.pdf"
-			(at 180.34 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Serial RGB LED"
-			(at 180.34 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "Worldsemi"
-			(at 180.34 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "WS2812E-1313"
-			(at 180.34 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 180.34 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C5446700"
-			(at 180.34 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C5446700"
-			(at 180.34 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a8db68d6-4e6b-4466-a2f2-b649fe654d19")
-		)
-		(pin "4"
-			(uuid "8d8ca96c-ddfe-4d37-aab4-4bd19071a032")
-		)
-		(pin "3"
-			(uuid "d9bb3247-ad86-4cbe-ba88-591f50c41f26")
-		)
-		(pin "2"
-			(uuid "fa74b419-4105-4b50-be5f-db875ed5805c")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
-					(reference "U52")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ICs:WS2812E-1313")
 		(at 43.18 102.87 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5324,6 +5259,71 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
 					(reference "U33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 261.62 151.13 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "24b9d5f2-5cbe-462f-b351-c1d12ff32f0f")
+		(property "Reference" "#PWR034"
+			(at 261.62 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 261.62 147.955 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 261.62 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 261.62 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "381490d6-6a1a-41cb-98e5-6023f65f67e1")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -6257,32 +6257,16 @@
 		)
 	)
 	(symbol
-		(lib_id "ICs:WS2812E-1313")
-		(at 214.63 152.4 0)
+		(lib_id "power:GNDD")
+		(at 193.04 151.13 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "350c5582-22aa-4e7d-a4e3-9743e9955e4e")
-		(property "Reference" "U53"
-			(at 208.28 147.828 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812"
-			(at 218.186 147.574 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "7Sigma:LED-SMD_4P-L1.3-W1.3-P0.80_WS2812E-1313"
-			(at 214.63 161.29 0)
+		(uuid "316c0f7f-ac6d-4599-83e2-f3b54d0af566")
+		(property "Reference" "#PWR024"
+			(at 193.04 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6290,8 +6274,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2402291527_Worldsemi-WS2812E-1313_C5446700.pdf"
-			(at 214.63 152.4 0)
+		(property "Value" "GND"
+			(at 193.04 147.955 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6299,8 +6291,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Serial RGB LED"
-			(at 214.63 152.4 0)
+		(property "Datasheet" ""
+			(at 193.04 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6308,67 +6300,22 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "Worldsemi"
-			(at 214.63 152.4 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 193.04 151.13 0)
 			(effects
 				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "WS2812E-1313"
-			(at 214.63 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 214.63 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C5446700"
-			(at 214.63 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C5446700"
-			(at 214.63 152.4 0)
-			(effects
-				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
 		)
 		(pin "1"
-			(uuid "76dea490-2a6c-4e43-be2e-5ed6ef23f16d")
-		)
-		(pin "4"
-			(uuid "0e75be4d-17ac-4ed3-b629-bde9245a4215")
-		)
-		(pin "3"
-			(uuid "c54faf50-5b5a-4863-a43b-a608faf53f2d")
-		)
-		(pin "2"
-			(uuid "5f30b4ea-766d-44c9-ac1f-cc752dd80bac")
+			(uuid "3cc992f9-e8b7-4bca-828b-d6b94e5a0fcf")
 		)
 		(instances
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
-					(reference "U53")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6401,7 +6348,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 36.068 29.21 90)
 			(effects
 				(font
@@ -7809,6 +7756,124 @@
 		)
 	)
 	(symbol
+		(lib_id "ICs:WS2812E-1313")
+		(at 214.63 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5f95056b-8442-4060-9b5f-9f773d1eba32")
+		(property "Reference" "U53"
+			(at 208.28 147.828 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812"
+			(at 218.186 147.574 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "7Sigma:LED-SMD_4P-L1.3-W1.3-P0.80_WS2812E-1313"
+			(at 214.63 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2402291527_Worldsemi-WS2812E-1313_C5446700.pdf"
+			(at 214.63 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Serial RGB LED"
+			(at 214.63 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Worldsemi"
+			(at 214.63 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "WS2812E-1313"
+			(at 214.63 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 214.63 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C5446700"
+			(at 214.63 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C5446700"
+			(at 214.63 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8faf0233-9c5c-43c1-8f0d-71f6737bc23f")
+		)
+		(pin "4"
+			(uuid "357ddd90-3ca4-4ffc-bfd4-c7b411653bfd")
+		)
+		(pin "3"
+			(uuid "9f15b1d5-cb6a-4fa5-81b0-69a9381a09df")
+		)
+		(pin "2"
+			(uuid "61fd7b36-48d3-4f66-8b70-9c9a613452ee")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
+					(reference "U53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at 193.04 134.62 180)
 		(unit 1)
@@ -8299,71 +8364,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
 					(reference "#PWR0103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 227.33 151.13 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "66de7214-0ad2-41ba-868c-2f926a72d363")
-		(property "Reference" "#PWR0120"
-			(at 227.33 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 227.33 147.955 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 227.33 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8e4c4357-9d68-4661-a7c8-d8f053a24b2c")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
-					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -9226,71 +9226,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
 					(reference "#PWR0102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 261.62 151.13 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "81b5f18c-7db1-4c8a-bc4d-48d4e9b12396")
-		(property "Reference" "#PWR0121"
-			(at 261.62 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 261.62 147.955 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 261.62 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 261.62 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 261.62 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "aff0643e-e96c-4bde-b96c-b7e55881c95e")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
-					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -11919,6 +11854,189 @@
 	)
 	(symbol
 		(lib_id "ICs:WS2812E-1313")
+		(at 180.34 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dc9c8f5c-2684-4cc9-aa51-7d28f9f4b31f")
+		(property "Reference" "U52"
+			(at 173.99 147.828 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812"
+			(at 183.896 147.574 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "7Sigma:LED-SMD_4P-L1.3-W1.3-P0.80_WS2812E-1313"
+			(at 180.34 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2402291527_Worldsemi-WS2812E-1313_C5446700.pdf"
+			(at 180.34 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Serial RGB LED"
+			(at 180.34 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Worldsemi"
+			(at 180.34 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "WS2812E-1313"
+			(at 180.34 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 180.34 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C5446700"
+			(at 180.34 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C5446700"
+			(at 180.34 152.4 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "472ac138-66f2-420b-a3e8-bef2e77e93cc")
+		)
+		(pin "4"
+			(uuid "b028037b-35ad-45f9-9b8c-3a808bc64e07")
+		)
+		(pin "3"
+			(uuid "7a2023d7-b097-4217-a2be-1b2f53c2f8d4")
+		)
+		(pin "2"
+			(uuid "23626c29-6563-4bc2-8015-2a63af68f9ad")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
+					(reference "U52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 227.33 151.13 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "df70412a-a89f-4ff1-96a1-9c782e60dd3c")
+		(property "Reference" "#PWR033"
+			(at 227.33 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 227.33 147.955 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 227.33 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d50a1fc5-ec09-4ba4-87a6-3e01b1773536")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ICs:WS2812E-1313")
 		(at 146.05 119.38 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12514,124 +12632,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
 					(reference "#PWR0111")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ICs:WS2812E-1313")
-		(at 248.92 152.4 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e7c9a4ec-224e-4782-b20c-6afcc15bb21b")
-		(property "Reference" "U54"
-			(at 242.57 147.828 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812"
-			(at 252.476 147.574 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "7Sigma:LED-SMD_4P-L1.3-W1.3-P0.80_WS2812E-1313"
-			(at 248.92 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2402291527_Worldsemi-WS2812E-1313_C5446700.pdf"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Serial RGB LED"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "Worldsemi"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "WS2812E-1313"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C5446700"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C5446700"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9f2487f2-b3c0-433a-8a4a-e74cdb206d92")
-		)
-		(pin "4"
-			(uuid "99987252-6c59-454d-854c-e3b1190f9f68")
-		)
-		(pin "3"
-			(uuid "cb293e74-24ba-4d06-90db-ca85b1f2dc34")
-		)
-		(pin "2"
-			(uuid "06f2d28a-2e60-42eb-ae15-4f7bd211f327")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/f9a135c0-3eb7-4b58-9837-16927ca9279a"
-					(reference "U54")
 					(unit 1)
 				)
 			)

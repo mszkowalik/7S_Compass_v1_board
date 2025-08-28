@@ -9,10 +9,7 @@
 		(company "7Sigma")
 	)
 	(lib_symbols
-		(symbol "Buttons:KH-6X6X4.3H-STM"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Buttons:GT-TC048D-H025-L1"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -21,7 +18,7 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "SW"
-				(at 1.27 2.54 0)
+				(at 0.635 5.715 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -29,8 +26,16 @@
 					(justify left)
 				)
 			)
-			(property "Value" "KH-6X6X4.3H-STM"
-				(at 0 -1.524 0)
+			(property "Value" "GT-TC048D-H025-L1"
+				(at 0 -3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "7Sigma:SW-SMD_4P-L4.2-W3.2-P2.15-LS4.5"
+				(at 0 7.62 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -38,8 +43,8 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "7Sigma:SW_SPST_6.0mm_6.0mm"
-				(at 0 5.08 0)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C843674.pdf"
+				(at 0 7.62 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -47,16 +52,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2212051012_Shenzhen-Kinghelm-Elec-KH-6X6X4-3H-STM_C2837530.pdf"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Push button switch, generic, two pins"
+			(property "Description" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -65,7 +61,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer 1" "Shenzhen Kinghelm Elec"
+			(property "Manufacturer 1" "G-Switch"
 				(at 0 0 0)
 				(effects
 					(font
@@ -74,7 +70,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part Number 1" "KH-6X6X4.3H-STM"
+			(property "Manufacturer Part Number 1" "GT-TC048D-H025-L1"
 				(at 0 0 0)
 				(effects
 					(font
@@ -92,7 +88,7 @@
 					(hide yes)
 				)
 			)
-			(property "Supplier Part Number 1" "C2837530"
+			(property "Supplier Part Number 1" "C843674"
 				(at 0 0 0)
 				(effects
 					(font
@@ -101,7 +97,7 @@
 					(hide yes)
 				)
 			)
-			(property "LCSC Part" "C2837530"
+			(property "LCSC Part" "C843674"
 				(at 0 0 0)
 				(effects
 					(font
@@ -119,9 +115,42 @@
 					(hide yes)
 				)
 			)
-			(symbol "KH-6X6X4.3H-STM_0_1"
+			(property "ki_fp_filters" "SW*MEC*5G*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GT-TC048D-H025-L1_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.54 2.54) (xy -2.286 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 3.81) (xy 2.286 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(circle
-					(center -2.032 0)
+					(center -1.778 2.54)
 					(radius 0.508)
 					(stroke
 						(width 0)
@@ -133,7 +162,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 1.27) (xy 0 3.048)
+						(xy 0 3.81) (xy 0 5.588)
 					)
 					(stroke
 						(width 0)
@@ -144,7 +173,7 @@
 					)
 				)
 				(circle
-					(center 2.032 0)
+					(center 1.778 2.54)
 					(radius 0.508)
 					(stroke
 						(width 0)
@@ -156,7 +185,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
+						(xy 2.54 0) (xy 2.54 2.54) (xy 2.286 2.54)
 					)
 					(stroke
 						(width 0)
@@ -167,7 +196,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -185,7 +214,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at -5.08 0 0)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -195,6 +224,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1115,211 +1180,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connectors:22-28-9023"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/22289023?display=pdf"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Right Angle Pin Header 2.54mm 2 Position"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer 1" "Molex"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer Part Number 1" "22-28-9023"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Supplier 1" "LCSC"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Supplier Part Number 1" "C492410"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Supplier 2" "Mouser"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Supplier Part Number 2" "538-22-28-9023"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC Part" "C492410"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "22-28-9023_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connectors:GT-USB-7010ASV"
 			(pin_names
 				(offset 1.016)
@@ -2062,7 +1922,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diodes:1N5819WS"
+		(symbol "Diodes:1N5819WT"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2081,7 +1941,7 @@
 					)
 				)
 			)
-			(property "Value" "1N5819WS"
+			(property "Value" "1N5819WT"
 				(at 0 -2.54 0)
 				(effects
 					(font
@@ -2089,7 +1949,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(property "Footprint" "Diode_SMD:D_SOD-523"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2098,7 +1958,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Others_B5819WS_C191023.html"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5185918.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2107,25 +1967,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Schottky Diode 40V 600mV@1A 1A SOD-323"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Sim.Device" "D"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
+			(property "Description" "Schottky Diode 40V 600mV@200mA 350mA SOD-523"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2143,7 +1985,7 @@
 					(hide yes)
 				)
 			)
-			(property "Continuous Current" "1A"
+			(property "Continuous Current" "350mA"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2152,7 +1994,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer 1" "Guangdong Hottech"
+			(property "Manufacturer 1" "Slkor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2161,7 +2003,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part Number 1" "1N5819WS"
+			(property "Manufacturer Part Number 1" "1N5819WT"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2179,7 +2021,7 @@
 					(hide yes)
 				)
 			)
-			(property "Supplier Part Number 1" "C191023"
+			(property "Supplier Part Number 1" "C5185918"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2188,7 +2030,7 @@
 					(hide yes)
 				)
 			)
-			(property "LCSC Part" "C191023"
+			(property "LCSC Part" "C5185918"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2197,7 +2039,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "diode"
+			(property "ki_keywords" "diode Schottky"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2215,10 +2057,10 @@
 					(hide yes)
 				)
 			)
-			(symbol "1N5819WS_0_1"
+			(symbol "1N5819WT_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
 					)
 					(stroke
 						(width 0.254)
@@ -2253,7 +2095,7 @@
 					)
 				)
 			)
-			(symbol "1N5819WS_1_1"
+			(symbol "1N5819WT_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -3403,7 +3245,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Inductor_SMD:L_Murata_DFE201610P"
+			(property "Footprint" "7Sigma:L_Murata_DFE201610P"
 				(at 0 -7.62 0)
 				(effects
 					(font
@@ -3619,7 +3461,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(property "Footprint" "7Sigma:R_0402_1005Metric"
 				(at -1.778 0 90)
 				(effects
 					(font
@@ -3816,7 +3658,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(property "Footprint" "7Sigma:R_0402_1005Metric"
 				(at -1.778 0 90)
 				(effects
 					(font
@@ -4013,7 +3855,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(property "Footprint" "7Sigma:R_0402_1005Metric"
 				(at -1.778 0 90)
 				(effects
 					(font
@@ -4210,7 +4052,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(property "Footprint" "7Sigma:R_0402_1005Metric"
 				(at -1.778 0 90)
 				(effects
 					(font
@@ -4407,7 +4249,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(property "Footprint" "7Sigma:R_0402_1005Metric"
 				(at -1.778 0 90)
 				(effects
 					(font
@@ -4604,7 +4446,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(property "Footprint" "7Sigma:R_0402_1005Metric"
 				(at -1.778 0 90)
 				(effects
 					(font
@@ -4801,7 +4643,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(property "Footprint" "7Sigma:R_0805_2012Metric"
 				(at -1.778 0 90)
 				(effects
 					(font
@@ -4997,7 +4839,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(property "Footprint" "7Sigma:R_0402_1005Metric"
 				(at 0 1.27 0)
 				(effects
 					(font
@@ -6326,13 +6168,19 @@
 		(uuid "08a189de-b876-4fd7-9bf2-dad1fd8a66b7")
 	)
 	(junction
+		(at 102.87 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08a5a50e-ab3b-4930-88f9-c676c0f3ed8b")
+	)
+	(junction
 		(at 181.61 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "102e499f-ae5d-4f94-991b-c1b505a0b7d5")
 	)
 	(junction
-		(at 177.8 104.14)
+		(at 172.72 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1c28dc17-d4b2-4485-8436-7861f1bd1c5c")
@@ -6404,13 +6252,19 @@
 		(uuid "66a5ba8f-3583-4562-9f99-5e88422d5814")
 	)
 	(junction
+		(at 215.9 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "687ba555-db64-44a9-9e99-d2277ebd2467")
+	)
+	(junction
 		(at 60.96 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6c11c48f-cf3f-4825-b5a4-0c04c8dea6de")
 	)
 	(junction
-		(at 186.69 111.76)
+		(at 181.61 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71f116f6-27c0-4fd4-8ee4-932b0c1aa7f4")
@@ -6422,7 +6276,7 @@
 		(uuid "7e749207-f994-4ca0-bb3e-ca4045356a97")
 	)
 	(junction
-		(at 194.31 104.14)
+		(at 189.23 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80616f4f-df9a-4bed-a2da-11eae37fe102")
@@ -6432,6 +6286,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a63d858-a9f9-45d6-aa0d-64c99663b203")
+	)
+	(junction
+		(at 215.9 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a9093a7-8bd5-4e5d-9a60-3d0f7e41619d")
 	)
 	(junction
 		(at 182.88 40.64)
@@ -6565,6 +6425,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 123.19) (xy 218.44 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a56ed9d-21d6-42dc-8303-08e615707afb")
+	)
+	(wire
+		(pts
 			(xy 105.41 105.41) (xy 110.49 105.41)
 		)
 		(stroke
@@ -6592,6 +6462,17 @@
 			(type default)
 		)
 		(uuid "11879610-db1e-492e-91ef-9b07337ca40f")
+	)
+	(wire
+		(pts
+			(xy 102.87 88.9) (xy 107.95 88.9)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "153ee3c7-83c0-4e85-82e4-9541cbf27f8c")
 	)
 	(wire
 		(pts
@@ -6625,6 +6506,17 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 88.9) (xy 102.87 88.9)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "1b6457bc-4ac3-478e-94ea-e5f732064df5")
+	)
+	(wire
+		(pts
 			(xy 92.71 115.57) (xy 92.71 119.38)
 		)
 		(stroke
@@ -6632,17 +6524,6 @@
 			(type default)
 		)
 		(uuid "1e1ca89f-3b8a-4b93-890c-5a5577d293b8")
-	)
-	(wire
-		(pts
-			(xy 107.95 88.9) (xy 102.87 88.9)
-		)
-		(stroke
-			(width 0.508)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "1e8a7f8d-b016-4b79-97cb-14e6ab2baa0f")
 	)
 	(wire
 		(pts
@@ -6667,7 +6548,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 104.14) (xy 194.31 104.14)
+			(xy 186.69 104.14) (xy 189.23 104.14)
 		)
 		(stroke
 			(width 0.508)
@@ -6698,7 +6579,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 111.76) (xy 186.69 124.46)
+			(xy 181.61 111.76) (xy 181.61 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6839,7 +6720,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 104.14) (xy 177.8 104.14)
+			(xy 143.51 104.14) (xy 172.72 104.14)
 		)
 		(stroke
 			(width 0.508)
@@ -6962,7 +6843,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 104.14) (xy 215.9 104.14)
+			(xy 189.23 104.14) (xy 215.9 104.14)
 		)
 		(stroke
 			(width 0.508)
@@ -7096,7 +6977,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 104.14) (xy 173.99 104.14)
+			(xy 172.72 104.14) (xy 168.91 104.14)
 		)
 		(stroke
 			(width 0)
@@ -7127,6 +7008,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 113.03) (xy 218.44 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ab5c951-a2b4-4e8b-a33e-f11c26d9120e")
+	)
+	(wire
+		(pts
 			(xy 275.59 73.66) (xy 251.46 73.66)
 		)
 		(stroke
@@ -7147,7 +7038,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 104.14) (xy 181.61 104.14)
+			(xy 172.72 104.14) (xy 176.53 104.14)
 		)
 		(stroke
 			(width 0.508)
@@ -7240,7 +7131,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 111.76) (xy 194.31 111.76)
+			(xy 181.61 111.76) (xy 189.23 111.76)
 		)
 		(stroke
 			(width 0)
@@ -7383,7 +7274,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 106.68) (xy 177.8 104.14)
+			(xy 172.72 106.68) (xy 172.72 104.14)
 		)
 		(stroke
 			(width 0)
@@ -7606,7 +7497,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 124.46) (xy 186.69 124.46)
+			(xy 173.99 124.46) (xy 181.61 124.46)
 		)
 		(stroke
 			(width 0)
@@ -7675,7 +7566,7 @@
 		(uuid "7fa6d622-0efb-4399-a73e-a6bb3998b4c4")
 	)
 	(label "VBAT"
-		(at 177.8 104.14 180)
+		(at 172.72 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7985,7 +7876,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 214.122 140.97 90)
 			(effects
 				(font
@@ -8166,7 +8057,7 @@
 	)
 	(symbol
 		(lib_id "Resistor:0402WGF7683TCE")
-		(at 194.31 107.95 0)
+		(at 189.23 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8174,7 +8065,7 @@
 		(dnp no)
 		(uuid "07f61b3d-9ff9-4604-a68b-064ed96ff0da")
 		(property "Reference" "R19"
-			(at 196.342 107.95 90)
+			(at 191.262 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8182,7 +8073,7 @@
 			)
 		)
 		(property "Value" "768K"
-			(at 192.786 107.95 90)
+			(at 187.706 107.95 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -8190,8 +8081,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 192.532 107.95 90)
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
+			(at 187.452 107.95 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8200,7 +8091,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C27017.pdf"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8209,7 +8100,7 @@
 			)
 		)
 		(property "Description" "768K 63mW 1% 0402"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8218,7 +8109,7 @@
 			)
 		)
 		(property "Power" "63mW"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8227,7 +8118,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8236,7 +8127,7 @@
 			)
 		)
 		(property "Footprint_Name" "0402"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8245,7 +8136,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Uni-Royal"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8254,7 +8145,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "0402WGF7683TCE"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8263,7 +8154,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8272,7 +8163,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C27017"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8281,7 +8172,7 @@
 			)
 		)
 		(property "LCSC Part" "C27017"
-			(at 194.31 107.95 0)
+			(at 189.23 107.95 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8306,7 +8197,7 @@
 	)
 	(symbol
 		(lib_id "Capacitor:GRM155R61H105KE05D")
-		(at 177.8 110.49 0)
+		(at 172.72 110.49 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8315,7 +8206,7 @@
 		(dnp no)
 		(uuid "105397ae-93e1-4a3b-b3d2-b07a3cd26c06")
 		(property "Reference" "C11"
-			(at 177.546 108.458 0)
+			(at 172.466 108.458 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -8325,7 +8216,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 177.546 112.522 0)
+			(at 172.466 112.522 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -8335,7 +8226,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 176.8348 114.3 0)
+			(at 171.7548 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8344,7 +8235,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2201180430_Murata-Electronics-GRM155R61H105KE05D_C1518208.pdf?_gl=1*1ue1ana*_ga*MjA3NTA3NDE1NC4xNzE1NDMyNTIw*_ga_98M84MKSZH*MTcxNzQwNTAzMi45LjEuMTcxNzQwNTIwOS41OS4wLjA."
-			(at 177.8 110.49 0)
+			(at 172.72 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8353,7 +8244,7 @@
 			)
 		)
 		(property "Description" "1uF 50V X5R 1% 0402"
-			(at 177.8 110.49 0)
+			(at 172.72 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8362,7 +8253,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 179.07 112.014 0)
+			(at 173.99 112.014 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -8371,7 +8262,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 179.07 113.03 0)
+			(at 173.99 113.03 0)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -8380,7 +8271,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 177.8 110.49 0)
+			(at 172.72 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8389,7 +8280,7 @@
 			)
 		)
 		(property "Footprint_Name" "0402"
-			(at 177.8 110.49 0)
+			(at 172.72 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8398,7 +8289,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Murata Electronics"
-			(at 177.8 110.49 0)
+			(at 172.72 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8407,7 +8298,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "GRM155R61H105KE05D"
-			(at 177.8 110.49 0)
+			(at 172.72 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8416,7 +8307,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 177.8 110.49 0)
+			(at 172.72 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8425,7 +8316,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C1518208"
-			(at 177.8 110.49 0)
+			(at 172.72 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8434,7 +8325,7 @@
 			)
 		)
 		(property "LCSC Part" "C1518208"
-			(at 177.8 110.49 0)
+			(at 172.72 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8549,7 +8440,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 212.598 82.55 90)
 			(effects
 				(font
@@ -8843,7 +8734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 232.41 135.382 90)
 			(effects
 				(font
@@ -8952,6 +8843,71 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
 					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 92.71 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ace40c1-2a12-4dcd-b972-5db78036584f")
+		(property "Reference" "#PWR022"
+			(at 92.71 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 92.71 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3ec1b091-ce3f-48d0-b479-d27cfbfb62db")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -9214,7 +9170,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 183.388 144.78 90)
 			(effects
 				(font
@@ -10455,7 +10411,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 49.53 118.618 90)
 			(effects
 				(font
@@ -10564,136 +10520,6 @@
 			(project ""
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
 					(reference "R26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connectors:22-28-9023")
-		(at 275.59 104.14 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6a49258a-38e0-4a72-af55-3a4abe14eff9")
-		(property "Reference" "J2"
-			(at 275.59 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 275.59 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/22289023?display=pdf"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Right Angle Pin Header 2.54mm 2 Position"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer 1" "Molex"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part Number 1" "22-28-9023"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 1" "LCSC"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 1" "C492410"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier 2" "Mouser"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part Number 2" "538-22-28-9023"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part" "C492410"
-			(at 275.59 104.14 0)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "49717ddd-9089-4455-8843-5c9452632efd")
-		)
-		(pin "1"
-			(uuid "5955ed1f-6f27-4601-ad05-29349aa10ec8")
-		)
-		(instances
-			(project ""
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
-					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -10897,7 +10723,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diodes:1N5819WS")
+		(lib_id "Diodes:1N5819WT")
 		(at 191.77 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10913,7 +10739,7 @@
 				)
 			)
 		)
-		(property "Value" "1N5819WS"
+		(property "Value" "1N5819WT"
 			(at 191.77 139.7 0)
 			(effects
 				(font
@@ -10921,7 +10747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -10930,7 +10756,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Others_B5819WS_C191023.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5185918.pdf"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -10939,7 +10765,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Schottky Diode 40V 600mV@1A 1A SOD-323"
+		(property "Description" "Schottky Diode 40V 600mV@200mA 350mA SOD-523"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -10975,7 +10801,7 @@
 				(hide yes)
 			)
 		)
-		(property "Continuous Current" "1A"
+		(property "Continuous Current" "350mA"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -10984,7 +10810,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "Guangdong Hottech"
+		(property "Manufacturer 1" "Slkor"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -10993,7 +10819,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "1N5819WS"
+		(property "Manufacturer Part Number 1" "1N5819WT"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -11011,7 +10837,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "C191023"
+		(property "Supplier Part Number 1" "C5185918"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -11020,7 +10846,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C191023"
+		(property "LCSC Part" "C5185918"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -11071,7 +10897,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 100.838 123.19 90)
 			(effects
 				(font
@@ -11187,7 +11013,7 @@
 	)
 	(symbol
 		(lib_id "Transistors:AO3401A")
-		(at 186.69 106.68 90)
+		(at 181.61 106.68 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11195,7 +11021,7 @@
 		(dnp no)
 		(uuid "7a5c3016-9581-4347-a75f-49808a8a54d3")
 		(property "Reference" "Q1"
-			(at 182.372 98.298 90)
+			(at 177.292 98.298 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11204,7 +11030,7 @@
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 182.372 100.838 90)
+			(at 177.292 100.838 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11213,7 +11039,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 184.15 101.6 0)
+			(at 179.07 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11222,7 +11048,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO3401A_AO3401A_C15127.html"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11231,7 +11057,7 @@
 			)
 		)
 		(property "Description" "P-Channel MOSFETs"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11240,7 +11066,7 @@
 			)
 		)
 		(property "Power" "1.4W"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11249,7 +11075,7 @@
 			)
 		)
 		(property "Drain Source On Resistance" "44mΩ@10V"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11258,7 +11084,7 @@
 			)
 		)
 		(property "Continuous Drain Current" "4A"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11267,7 +11093,7 @@
 			)
 		)
 		(property "Drain Source Voltage" "30V"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11276,7 +11102,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Alpha & Omega Semicon"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11285,7 +11111,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "AO3401A"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11294,7 +11120,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11303,7 +11129,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C15127"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11312,7 +11138,7 @@
 			)
 		)
 		(property "LCSC Part" "C15127"
-			(at 186.69 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11581,7 +11407,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 240.792 36.83 90)
 			(effects
 				(font
@@ -11913,6 +11739,158 @@
 		)
 	)
 	(symbol
+		(lib_id "Capacitor:CL05A106MP5NUNC")
+		(at 92.71 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "87f1177d-db06-4e93-9c1e-f2dfa7ba7eac")
+		(property "Reference" "C26"
+			(at 92.964 90.678 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 92.964 94.742 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 93.6752 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C315248.pdf"
+			(at 92.71 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "10uF 10V X5R 10% 0402"
+			(at 92.71 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 91.44 94.234 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 91.44 95.25 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 92.71 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 92.71 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 92.71 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "CL05A106MP5NUNC"
+			(at 92.71 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 92.71 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C315248"
+			(at 92.71 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C315248"
+			(at 92.71 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "daf48623-3279-4509-9255-11bfd8087220")
+		)
+		(pin "1"
+			(uuid "a0e2e53e-be70-4b47-83ed-807d8c4816bb")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Resistor:0402WGF5101TCE")
 		(at 49.53 106.68 90)
 		(unit 1)
@@ -11938,7 +11916,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 49.53 108.458 90)
 			(effects
 				(font
@@ -12078,7 +12056,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 49.53 121.158 90)
 			(effects
 				(font
@@ -12219,7 +12197,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 107.188 123.19 90)
 			(effects
 				(font
@@ -12424,7 +12402,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 225.552 46.99 90)
 			(effects
 				(font
@@ -12564,7 +12542,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 240.792 44.45 90)
 			(effects
 				(font
@@ -12771,7 +12749,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 94.488 123.19 90)
 			(effects
 				(font
@@ -13525,7 +13503,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diodes:1N5819WS")
+		(lib_id "Diodes:1N5819WT")
 		(at 191.77 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13541,7 +13519,7 @@
 				)
 			)
 		)
-		(property "Value" "1N5819WS"
+		(property "Value" "1N5819WT"
 			(at 191.77 148.59 0)
 			(effects
 				(font
@@ -13549,7 +13527,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13558,7 +13536,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Others_B5819WS_C191023.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5185918.pdf"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13567,7 +13545,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Schottky Diode 40V 600mV@1A 1A SOD-323"
+		(property "Description" "Schottky Diode 40V 600mV@200mA 350mA SOD-523"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13603,7 +13581,7 @@
 				(hide yes)
 			)
 		)
-		(property "Continuous Current" "1A"
+		(property "Continuous Current" "350mA"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13612,7 +13590,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "Guangdong Hottech"
+		(property "Manufacturer 1" "Slkor"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13621,7 +13599,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "1N5819WS"
+		(property "Manufacturer Part Number 1" "1N5819WT"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13639,7 +13617,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "C191023"
+		(property "Supplier Part Number 1" "C5185918"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13648,7 +13626,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C191023"
+		(property "LCSC Part" "C5185918"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13805,7 +13783,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 177.8 114.3 0)
+		(at 172.72 114.3 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13814,7 +13792,7 @@
 		(dnp no)
 		(uuid "bdb21fce-35d5-41ed-84a6-79adffd65c9c")
 		(property "Reference" "#PWR049"
-			(at 177.8 120.65 0)
+			(at 172.72 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13823,7 +13801,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 177.8 117.475 0)
+			(at 172.72 117.475 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13831,7 +13809,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 114.3 0)
+			(at 172.72 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13840,7 +13818,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 114.3 0)
+			(at 172.72 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13849,7 +13827,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 177.8 114.3 0)
+			(at 172.72 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14056,7 +14034,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 55.88 110.998 90)
 			(effects
 				(font
@@ -14197,7 +14175,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "7Sigma:R_0805_2012Metric"
 			(at 224.79 105.918 90)
 			(effects
 				(font
@@ -14774,7 +14752,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Murata_DFE201610P"
+		(property "Footprint" "7Sigma:L_Murata_DFE201610P"
 			(at 207.01 26.67 0)
 			(effects
 				(font
@@ -14914,7 +14892,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "7Sigma:R_0402_1005Metric"
 			(at 149.86 115.57 0)
 			(effects
 				(font
@@ -15038,16 +15016,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Buttons:KH-6X6X4.3H-STM")
-		(at 215.9 118.11 90)
+		(lib_id "Buttons:GT-TC048D-H025-L1")
+		(at 218.44 118.11 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ea25b058-907f-4ac0-b7a7-bf7d6f4cb627")
-		(property "Reference" "SW1"
-			(at 213.36 116.84 0)
+		(uuid "e7f09458-8625-4d91-835d-ab212a8d5370")
+		(property "Reference" "SW2"
+			(at 212.725 117.475 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15055,16 +15033,15 @@
 				(justify left)
 			)
 		)
-		(property "Value" "KH-6X6X4.3H-STM"
-			(at 217.424 118.11 0)
+		(property "Value" "GT-TC048D-H025-L1"
+			(at 221.615 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Footprint" "7Sigma:SW_SPST_6.0mm_6.0mm"
+		(property "Footprint" "7Sigma:SW-SMD_4P-L4.2-W3.2-P2.15-LS4.5"
 			(at 210.82 118.11 0)
 			(effects
 				(font
@@ -15073,7 +15050,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2212051012_Shenzhen-Kinghelm-Elec-KH-6X6X4-3H-STM_C2837530.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C843674.pdf"
 			(at 210.82 118.11 0)
 			(effects
 				(font
@@ -15082,8 +15059,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 215.9 118.11 0)
+		(property "Description" ""
+			(at 218.44 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15091,8 +15068,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "Shenzhen Kinghelm Elec"
-			(at 215.9 118.11 0)
+		(property "Manufacturer 1" "G-Switch"
+			(at 218.44 118.11 0)
 			(effects
 				(font
 					(size 1 1)
@@ -15100,8 +15077,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "KH-6X6X4.3H-STM"
-			(at 215.9 118.11 0)
+		(property "Manufacturer Part Number 1" "GT-TC048D-H025-L1"
+			(at 218.44 118.11 0)
 			(effects
 				(font
 					(size 1 1)
@@ -15110,7 +15087,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 215.9 118.11 0)
+			(at 218.44 118.11 0)
 			(effects
 				(font
 					(size 1 1)
@@ -15118,8 +15095,8 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "C2837530"
-			(at 215.9 118.11 0)
+		(property "Supplier Part Number 1" "C843674"
+			(at 218.44 118.11 0)
 			(effects
 				(font
 					(size 1 1)
@@ -15127,8 +15104,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C2837530"
-			(at 215.9 118.11 0)
+		(property "LCSC Part" "C843674"
+			(at 218.44 118.11 0)
 			(effects
 				(font
 					(size 1 1)
@@ -15137,15 +15114,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "5bb2ecb0-21cc-4511-b150-8785caf071b1")
+			(uuid "602edba9-541a-4a55-bed7-6651bf787f29")
 		)
 		(pin "2"
-			(uuid "30f062f8-f7df-4363-a0e0-38d46930c30d")
+			(uuid "88f8fab5-ef3c-45d7-8b77-372689595cd1")
+		)
+		(pin "3"
+			(uuid "2acb157b-e3b1-467f-9293-b860c45b6c52")
+		)
+		(pin "4"
+			(uuid "193ab010-e731-4a0d-9df5-9524d5e90669")
 		)
 		(instances
 			(project ""
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
-					(reference "SW1")
+					(reference "SW2")
 					(unit 1)
 				)
 			)

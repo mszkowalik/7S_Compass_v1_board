@@ -40,7 +40,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(property "Footprint" "7Sigma:C_0402_1005Metric"
 				(at 0.9652 -3.81 0)
 				(effects
 					(font
@@ -657,7 +657,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistors:AO3401A"
+		(symbol "Transistors:SK2301AAT"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -674,7 +674,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "AO3401A"
+			(property "Value" "SK2301AAT"
 				(at 5.08 -1.27 0)
 				(effects
 					(font
@@ -683,7 +683,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(property "Footprint" "7Sigma:SOT-523"
 				(at 5.08 2.54 0)
 				(effects
 					(font
@@ -692,7 +692,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO3401A_AO3401A_C15127.html"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5334586.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -701,7 +701,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "P-Channel MOSFETs"
+			(property "Description" "P-MOS 20V 2.3A 700mW SOT-523"
 				(at 0 0 0)
 				(effects
 					(font
@@ -710,7 +710,7 @@
 					(hide yes)
 				)
 			)
-			(property "Power" "1.4W"
+			(property "Power" "700mW"
 				(at 0 0 0)
 				(effects
 					(font
@@ -719,7 +719,7 @@
 					(hide yes)
 				)
 			)
-			(property "Drain Source On Resistance" "44mΩ@10V"
+			(property "Drain Source On Resistance" "130mΩ@4.5V"
 				(at 0 0 0)
 				(effects
 					(font
@@ -728,7 +728,7 @@
 					(hide yes)
 				)
 			)
-			(property "Continuous Drain Current" "4A"
+			(property "Continuous Drain Current" "2.3A"
 				(at 0 0 0)
 				(effects
 					(font
@@ -737,7 +737,7 @@
 					(hide yes)
 				)
 			)
-			(property "Drain Source Voltage" "30V"
+			(property "Drain Source Voltage" "20V"
 				(at 0 0 0)
 				(effects
 					(font
@@ -746,7 +746,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer 1" "Alpha & Omega Semicon"
+			(property "Manufacturer 1" "Shikues"
 				(at 0 0 0)
 				(effects
 					(font
@@ -755,7 +755,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part Number 1" "AO3401A"
+			(property "Manufacturer Part Number 1" "SK2301AAT"
 				(at 0 0 0)
 				(effects
 					(font
@@ -773,7 +773,7 @@
 					(hide yes)
 				)
 			)
-			(property "Supplier Part Number 1" "C15127"
+			(property "Supplier Part Number 1" "C5334586"
 				(at 0 0 0)
 				(effects
 					(font
@@ -782,7 +782,7 @@
 					(hide yes)
 				)
 			)
-			(property "LCSC Part" "C15127"
+			(property "LCSC Part" "C5334586"
 				(at 0 0 0)
 				(effects
 					(font
@@ -800,7 +800,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "AO3401A_0_1"
+			(symbol "SK2301AAT_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -967,7 +967,7 @@
 					)
 				)
 			)
-			(symbol "AO3401A_1_1"
+			(symbol "SK2301AAT_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -3671,7 +3671,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 115.316 98.044 0)
+			(at 111.76 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3789,7 +3789,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 46.736 48.514 0)
+			(at 43.18 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3972,7 +3972,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 149.606 48.514 0)
+			(at 146.05 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4090,7 +4090,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 218.186 98.044 0)
+			(at 214.63 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4208,7 +4208,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 252.476 114.554 0)
+			(at 248.92 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4326,7 +4326,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 252.476 147.574 0)
+			(at 248.92 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4509,7 +4509,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 252.476 131.064 0)
+			(at 248.92 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4627,7 +4627,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 46.736 114.554 0)
+			(at 43.18 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4745,7 +4745,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 115.316 131.064 0)
+			(at 111.76 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4928,7 +4928,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 46.736 131.064 0)
+			(at 43.18 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5046,7 +5046,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 46.736 98.044 0)
+			(at 43.18 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5164,7 +5164,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 252.476 98.044 0)
+			(at 248.92 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5347,7 +5347,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 252.476 48.514 0)
+			(at 248.92 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5465,7 +5465,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 46.736 147.574 0)
+			(at 43.18 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5583,7 +5583,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 183.896 114.554 0)
+			(at 180.34 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5701,7 +5701,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 218.186 81.534 0)
+			(at 214.63 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5884,7 +5884,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 252.476 81.534 0)
+			(at 248.92 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6002,7 +6002,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 115.316 147.574 0)
+			(at 111.76 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6103,7 +6103,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistors:AO3401A")
+		(lib_id "Transistors:SK2301AAT")
 		(at 41.91 27.94 270)
 		(mirror x)
 		(unit 1)
@@ -6121,8 +6121,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3401A"
-			(at 38.1 21.082 90)
+		(property "Value" "SK2301AAT"
+			(at 40.64 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6130,7 +6130,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "7Sigma:SOT-523"
 			(at 44.45 22.86 0)
 			(effects
 				(font
@@ -6139,7 +6139,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO3401A_AO3401A_C15127.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5334586.pdf"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6148,7 +6148,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "P-Channel MOSFETs"
+		(property "Description" "P-MOS 20V 2.3A 700mW SOT-523"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6157,7 +6157,7 @@
 				(hide yes)
 			)
 		)
-		(property "Power" "1.4W"
+		(property "Power" "700mW"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6166,7 +6166,7 @@
 				(hide yes)
 			)
 		)
-		(property "Drain Source On Resistance" "44mΩ@10V"
+		(property "Drain Source On Resistance" "130mΩ@4.5V"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6175,7 +6175,7 @@
 				(hide yes)
 			)
 		)
-		(property "Continuous Drain Current" "4A"
+		(property "Continuous Drain Current" "2.3A"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6184,7 +6184,7 @@
 				(hide yes)
 			)
 		)
-		(property "Drain Source Voltage" "30V"
+		(property "Drain Source Voltage" "20V"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6193,7 +6193,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "Alpha & Omega Semicon"
+		(property "Manufacturer 1" "Shikues"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6202,7 +6202,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "AO3401A"
+		(property "Manufacturer Part Number 1" "SK2301AAT"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6220,7 +6220,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "C15127"
+		(property "Supplier Part Number 1" "C5334586"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6229,7 +6229,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C15127"
+		(property "LCSC Part" "C5334586"
 			(at 41.91 27.94 0)
 			(effects
 				(font
@@ -6610,7 +6610,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 81.026 48.514 0)
+			(at 77.47 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6728,7 +6728,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 115.316 65.024 0)
+			(at 111.76 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7106,7 +7106,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 115.316 81.534 0)
+			(at 111.76 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7289,7 +7289,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 115.316 114.554 0)
+			(at 111.76 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7537,7 +7537,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 81.026 131.064 0)
+			(at 77.47 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7655,7 +7655,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 149.606 81.534 0)
+			(at 146.05 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7773,7 +7773,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 218.186 147.574 0)
+			(at 214.63 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7956,7 +7956,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 149.606 65.024 0)
+			(at 146.05 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8139,7 +8139,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 183.896 98.044 0)
+			(at 180.34 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8517,7 +8517,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 252.476 65.024 0)
+			(at 248.92 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8700,7 +8700,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 149.606 98.044 0)
+			(at 146.05 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8948,7 +8948,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 81.026 98.044 0)
+			(at 77.47 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9066,7 +9066,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 218.186 131.064 0)
+			(at 214.63 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9249,7 +9249,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 183.896 81.534 0)
+			(at 180.34 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9497,7 +9497,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 149.606 147.574 0)
+			(at 146.05 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9745,7 +9745,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 183.896 131.064 0)
+			(at 180.34 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9863,7 +9863,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 46.736 81.534 0)
+			(at 43.18 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10046,7 +10046,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 218.186 114.554 0)
+			(at 214.63 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10371,7 +10371,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 62.5348 33.02 0)
 			(effects
 				(font
@@ -10642,7 +10642,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 218.186 48.514 0)
+			(at 214.63 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10760,7 +10760,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 81.026 65.024 0)
+			(at 77.47 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10943,7 +10943,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 115.316 48.514 0)
+			(at 111.76 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11191,7 +11191,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 183.896 65.024 0)
+			(at 180.34 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11439,7 +11439,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 81.026 81.534 0)
+			(at 77.47 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11622,7 +11622,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 149.606 131.064 0)
+			(at 146.05 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11870,7 +11870,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 183.896 147.574 0)
+			(at 180.34 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12053,7 +12053,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 149.606 114.554 0)
+			(at 146.05 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12171,7 +12171,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 183.896 48.514 0)
+			(at 180.34 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12289,7 +12289,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 81.026 114.554 0)
+			(at 77.47 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12472,7 +12472,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 218.186 65.024 0)
+			(at 214.63 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12655,7 +12655,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 46.736 65.024 0)
+			(at 43.18 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12785,7 +12785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 52.3748 33.02 0)
 			(effects
 				(font
@@ -13186,7 +13186,7 @@
 			)
 		)
 		(property "Value" "WS2812"
-			(at 81.026 147.574 0)
+			(at 77.47 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)

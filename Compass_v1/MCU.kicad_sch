@@ -41,7 +41,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(property "Footprint" "7Sigma:C_0402_1005Metric"
 				(at 0.9652 -3.81 0)
 				(effects
 					(font
@@ -194,6 +194,247 @@
 				)
 			)
 			(symbol "CL05A106MP5NUNC_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Capacitor:GJM1555C1H1R2WB01D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.254 2.032 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1.2pF"
+				(at 0.254 -2.032 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "7Sigma:C_0402_1005Metric"
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121611_muRata-GJM1555C1H1R2WB01D_C76899.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "1.2pF 50V C0G 0.5pF 0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Dielectric" "C0G"
+				(at -1.27 -1.524 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Voltage" "50V"
+				(at -1.27 -2.54 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Tolerance" "0.5pF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint_Name" "0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer 1" "Murata Electronics"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part Number 1" "GJM1555C1H1R2WB01D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 1" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 1" "C76899"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 2" "Mouser"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 2" "81-GJM1555C1H1R2WB1D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C76899"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GJM1555C1H1R2WB01D_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GJM1555C1H1R2WB01D_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -2373,6 +2614,239 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Inductors:MLG1005S2N0BT000"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2nH"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "7Sigma:L_0402_1005Metric"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "2nH 900mA 0.1nH 0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Tolerance" "0.1nH"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Rated_Current" "900mA"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint_Name" "0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer 1" "TDK"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 1" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 1" "C76769"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 2" "Mouser"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C76769"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MLG1005S2N0BT000_0_1"
+				(arc
+					(start -4.06 -0.01)
+					(mid -3.055 1.013)
+					(end -2.03 0.01)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.03 -0.01)
+					(mid -1.025 1.013)
+					(end 0 0.01)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.01)
+					(mid 1.005 1.013)
+					(end 2.03 0.01)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 2.03 -0.01)
+					(mid 3.035 1.013)
+					(end 4.06 0.01)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MLG1005S2N0BT000_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 1.016)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 1.016)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "LEDs:LTST-C281KRKT"
 			(pin_numbers
 				(hide yes)
@@ -2401,7 +2875,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+			(property "Footprint" "7Sigma:LED_0402_1005Metric"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2627,6 +3101,394 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Radio:ACS0301U"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "AE"
+				(at -1.905 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "6GHz ~ 8.2GHz"
+				(at -1.905 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "7Sigma:ANT_1206_3216Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://abracon.com/datasheets/ACS0301U.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Ceramic Chip Antenna 6.24 GHz ~ 8.5 GHz"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Peak Gain" "4.5 dBi"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Working Central Frequency" "7.37 GHz"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "V.S.W.R" "≤2.0"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer 1" "Abracon LLC."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part Number 1" "ACS0301U"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 1" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 1" "C3284774"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 2" "Mouser"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 2" "535-ACS0301UCT-ND"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C3284774"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "antenna"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "ACS0301U_0_1"
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0 -2.54) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ACS0301U_1_1"
+				(pin input line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Radio:KH5220-A36"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "AE"
+				(at -1.905 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "2.4GHz"
+				(at -1.905 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "7Sigma:Kinghelm_KH5220-A36"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121246_Shenzhen-Kinghelm-Elec-KH5220-A36_C484543.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Ceramic Chip Antenna 2.4GHz"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Peak Gain" "4.97 dBi"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Working Central Frequency" "2450 MHz"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "V.S.W.R" "≤2.0"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer 1" "Shenzhen Kinghelm Elec"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part Number 1" "KH5220-A36"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 1" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 1" "C484543"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C484543"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "antenna"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "KH5220-A36_0_1"
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0 -2.54) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "KH5220-A36_1_1"
+				(pin input line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3074,17 +3936,17 @@
 	)
 	(text "https://www.lcsc.com/product-detail/C496564.html"
 		(exclude_from_sim no)
-		(at 226.568 100.076 0)
+		(at 255.524 104.394 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "36d8073d-3a03-4a3b-bd6e-e8e23f9b9348")
+		(uuid "1e20ddc5-63b0-44fe-9470-d720ce2d926d")
 	)
 	(text_box "https://www.lcsc.com/product-detail/C22467680.html"
 		(exclude_from_sim no)
-		(at 210.82 35.56 0)
+		(at 209.55 39.37 0)
 		(size 55.245 3.81)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -3121,7 +3983,13 @@
 		(uuid "0ce53140-8398-4732-8056-205416859338")
 	)
 	(junction
-		(at 234.95 30.48)
+		(at 220.98 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1131eb81-5226-42f9-a416-a39d95ac64be")
+	)
+	(junction
+		(at 205.74 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "22df45d1-e7a8-487b-8bf9-7055fcd07bcd")
@@ -3199,22 +4067,34 @@
 		(uuid "801169fc-ec65-42fa-8f60-de65f887465c")
 	)
 	(junction
+		(at 251.46 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80b9d295-56e4-4fc9-870b-8d7bec257b98")
+	)
+	(junction
 		(at 163.83 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f11e537-cb99-4621-8233-d08b4d1405c3")
 	)
 	(junction
-		(at 226.06 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a4bce530-6a46-47de-8fd3-0e4e85df75ad")
-	)
-	(junction
 		(at 163.83 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a95f2071-d5db-4869-8350-0c10c00bf779")
+	)
+	(junction
+		(at 233.68 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b5cf7819-49ba-4329-819e-bfc78f26a436")
+	)
+	(junction
+		(at 208.28 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bba4325a-54c7-4c50-a509-b197cc0e4441")
 	)
 	(junction
 		(at 114.3 83.82)
@@ -3281,12 +4161,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "faff09c9-12c9-4301-b802-56ef74ff8e88")
-	)
-	(junction
-		(at 237.49 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "feace617-d043-4e30-8385-bf14df25e2ae")
 	)
 	(no_connect
 		(at 161.29 107.95)
@@ -3372,7 +4246,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 52.07) (xy 232.41 52.07)
+			(xy 187.96 55.88) (xy 203.2 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3412,6 +4286,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 91.44) (xy 223.52 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c46e332-bb25-4b9f-b0e8-7e754c1e2309")
+	)
+	(wire
+		(pts
 			(xy 82.55 45.72) (xy 115.57 45.72)
 		)
 		(stroke
@@ -3429,6 +4313,16 @@
 			(type default)
 		)
 		(uuid "1f7be18d-05a9-42f9-9183-f470019f2629")
+	)
+	(wire
+		(pts
+			(xy 251.46 86.36) (xy 251.46 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20d75496-ca4d-4b47-8879-129613251df3")
 	)
 	(wire
 		(pts
@@ -3552,6 +4446,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 55.88) (xy 250.19 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38c54506-2939-4c4a-b8a3-1448c22b3f9f")
+	)
+	(wire
+		(pts
 			(xy 163.83 77.47) (xy 163.83 74.93)
 		)
 		(stroke
@@ -3672,6 +4576,26 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 86.36) (xy 237.49 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f26d3a6-27e6-4107-af63-a8244d18cc14")
+	)
+	(wire
+		(pts
+			(xy 231.14 33.02) (xy 250.19 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65f84885-6b26-466d-943a-48fde01832e3")
+	)
+	(wire
+		(pts
 			(xy 161.29 57.15) (xy 163.83 57.15)
 		)
 		(stroke
@@ -3712,6 +4636,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 86.36) (xy 251.46 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ef95d2f-eed0-45e5-a261-9f328ee00746")
+	)
+	(wire
+		(pts
 			(xy 161.29 97.79) (xy 163.83 97.79)
 		)
 		(stroke
@@ -3729,6 +4663,26 @@
 			(type default)
 		)
 		(uuid "7664eace-b929-4542-a7e5-bf44f833ad12")
+	)
+	(wire
+		(pts
+			(xy 213.36 55.88) (xy 220.98 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76b6361b-2fd1-4395-9c36-627b6c404b85")
+	)
+	(wire
+		(pts
+			(xy 257.81 55.88) (xy 274.32 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7822e9d4-9feb-4bce-99e0-2d37e529d443")
 	)
 	(wire
 		(pts
@@ -3759,6 +4713,16 @@
 			(type default)
 		)
 		(uuid "80979740-274a-4b5d-936d-62c886225f07")
+	)
+	(wire
+		(pts
+			(xy 210.82 33.02) (xy 220.98 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "861d184b-3c94-4be0-8376-4d79fb6da5de")
 	)
 	(wire
 		(pts
@@ -3799,16 +4763,6 @@
 			(type default)
 		)
 		(uuid "8a981276-8f1b-4e41-897e-8bbe695826b2")
-	)
-	(wire
-		(pts
-			(xy 237.49 57.15) (xy 240.03 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ba27c79-cac2-40e4-bf84-41414f25a0a9")
 	)
 	(wire
 		(pts
@@ -3912,6 +4866,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 86.36) (xy 215.9 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a22a96b0-e73a-4ccc-9c02-ee6431beac4b")
+	)
+	(wire
+		(pts
 			(xy 111.76 127) (xy 115.57 127)
 		)
 		(stroke
@@ -3919,6 +4883,16 @@
 			(type default)
 		)
 		(uuid "a34aa16f-7fcb-4ba8-aebf-554ee9afd4fe")
+	)
+	(wire
+		(pts
+			(xy 251.46 86.36) (xy 255.27 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7cf749e-3fb0-4141-a12a-7e9d725b11dc")
 	)
 	(wire
 		(pts
@@ -3949,6 +4923,16 @@
 			(type default)
 		)
 		(uuid "b0c5a294-6939-425b-82a5-352c7a34548f")
+	)
+	(wire
+		(pts
+			(xy 257.81 33.02) (xy 274.32 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b559b034-f043-42a5-a328-b3e4e320f6e5")
 	)
 	(wire
 		(pts
@@ -4012,13 +4996,23 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 30.48) (xy 237.49 30.48)
+			(xy 205.74 38.1) (xy 208.28 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cbd7a721-dbac-45c3-bece-8d44e5bc290b")
+	)
+	(wire
+		(pts
+			(xy 208.28 60.96) (xy 210.82 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd7fadd8-f999-4132-bb57-af456cea7c33")
 	)
 	(wire
 		(pts
@@ -4042,13 +5036,13 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 93.98) (xy 228.6 93.98)
+			(xy 226.06 86.36) (xy 233.68 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d4b99dcc-4ff5-4f6f-a2f8-2cb9e633ede6")
+		(uuid "d29fa441-2c4c-429a-947b-f207d2f1027b")
 	)
 	(wire
 		(pts
@@ -4069,6 +5063,16 @@
 			(type default)
 		)
 		(uuid "dd593e09-6c0b-4d12-a6bd-55b69f14a8db")
+	)
+	(wire
+		(pts
+			(xy 265.43 86.36) (xy 274.32 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd7f011c-e506-418c-838e-26869d811d67")
 	)
 	(wire
 		(pts
@@ -4122,7 +5126,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 25.4) (xy 229.87 25.4)
+			(xy 187.96 33.02) (xy 200.66 33.02)
 		)
 		(stroke
 			(width 0)
@@ -4139,6 +5143,16 @@
 			(type default)
 		)
 		(uuid "e9fcb7e1-a187-4387-b179-d130f905f92c")
+	)
+	(wire
+		(pts
+			(xy 233.68 88.9) (xy 233.68 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecfb800c-9971-41f9-9e02-e2d486e58ccf")
 	)
 	(wire
 		(pts
@@ -4212,16 +5226,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 88.9) (xy 220.98 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd252404-596a-4e64-8371-72b18de10efa")
-	)
-	(wire
-		(pts
 			(xy 82.55 96.52) (xy 115.57 96.52)
 		)
 		(stroke
@@ -4239,6 +5243,16 @@
 			(type default)
 		)
 		(uuid "ff743cee-c38c-4ec4-a5bc-20db0ec133e8")
+	)
+	(label "ANT_BT"
+		(at 198.12 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0619d1ae-1abb-4c46-8119-bbf49e0252af")
 	)
 	(label "USB_D+"
 		(at 82.55 134.62 0)
@@ -4351,7 +5365,7 @@
 		(uuid "688eabec-39b7-4737-a46f-17b780d598f4")
 	)
 	(label "ANT2"
-		(at 218.44 52.07 0)
+		(at 187.96 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4391,7 +5405,7 @@
 		(uuid "7fa74548-8350-4312-a3af-36b1b39f6c7b")
 	)
 	(label "ANT1"
-		(at 218.44 25.4 0)
+		(at 187.96 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4459,16 +5473,6 @@
 			(justify left bottom)
 		)
 		(uuid "d135362c-59f9-422d-9937-1055eab1c72e")
-	)
-	(label "ANT_BT"
-		(at 203.2 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dc374e92-7764-49e0-a3da-f4a58e5eaf44")
 	)
 	(label "P0.04_SPIS_CS"
 		(at 82.55 43.18 0)
@@ -4703,25 +5707,25 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 218.44 88.9 0)
+		(at 267.97 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "50f4fb4d-e08b-4706-93d1-5cdb6b10daf3")
+		(uuid "071dd7bc-9613-4e75-b7ca-96817ef84987")
 		(property "Netclass" "SC_50R"
-			(at 215.138 84.836 0)
+			(at 271.272 90.424 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Component Class" ""
-			(at -10.16 59.69 0)
+			(at 496.57 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4733,7 +5737,127 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 224.79 52.07 0)
+		(at 233.68 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29158b81-5205-4a77-b979-a239f677882e")
+		(property "Netclass" "SC_50R"
+			(at 230.378 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 5.08 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 241.3 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ac1d1bc-168d-400d-88a1-7ac0729e5d03")
+		(property "Netclass" "SC_50R"
+			(at 237.998 51.816 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 12.7 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 241.3 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "543861e1-13bb-4e6b-8b4b-b262d9a2b5ca")
+		(property "Netclass" "SC_50R"
+			(at 237.998 28.956 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 12.7 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 213.36 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55776401-08ec-42fa-bdba-127a6bca27a2")
+		(property "Netclass" "SC_50R"
+			(at 210.058 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -15.24 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 195.58 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4742,7 +5866,7 @@
 		)
 		(uuid "7b069f1f-c18f-4535-a92e-bfcd8e1ea114")
 		(property "Netclass" "SC_50R"
-			(at 221.488 48.006 0)
+			(at 192.278 51.816 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4751,7 +5875,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -3.81 22.86 0)
+			(at -33.02 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4763,7 +5887,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 224.79 25.4 0)
+		(at 195.58 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4772,7 +5896,7 @@
 		)
 		(uuid "837a73cb-ad60-46c6-8495-13551c961ee0")
 		(property "Netclass" "SC_50R"
-			(at 221.488 21.336 0)
+			(at 192.278 28.956 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4781,7 +5905,67 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -3.81 -3.81 0)
+			(at -33.02 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 213.36 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3aac030-7020-4730-835c-cffaa7e83888")
+		(property "Netclass" "SC_50R"
+			(at 210.058 28.956 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -15.24 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 251.46 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc72116c-6490-4602-ba8e-0b7582c600ef")
+		(property "Netclass" "SC_50R"
+			(at 248.158 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 22.86 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4816,7 +6000,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "7Sigma:LED_0402_1005Metric"
 			(at 259.08 137.16 0)
 			(effects
 				(font
@@ -4942,6 +6126,162 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Radio:ACS0301U")
+		(at 274.32 27.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "077bd0b5-6141-4655-ba8f-dedabacca1d8")
+		(property "Reference" "AE6"
+			(at 272.415 26.035 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "6GHz ~ 8.2GHz"
+			(at 272.415 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "7Sigma:ANT_1206_3216Metric"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://abracon.com/datasheets/ACS0301U.pdf"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Ceramic Chip Antenna 6.24 GHz ~ 8.5 GHz"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Peak Gain" "4.5 dBi"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Working Central Frequency" "7.37 GHz"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "V.S.W.R" "≤2.0"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Abracon LLC."
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "ACS0301U"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C3284774"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "535-ACS0301UCT-ND"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C3284774"
+			(at 274.32 27.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2d9cb097-0bdd-4e99-b974-56a3a45485fd")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "AE6")
 					(unit 1)
 				)
 			)
@@ -5274,7 +6614,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 234.95 30.48 0)
+		(at 205.74 38.1 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5282,7 +6622,7 @@
 		(dnp no)
 		(uuid "1fbad00f-ded3-4bcc-b37a-73816e7cefce")
 		(property "Reference" "#PWR032"
-			(at 234.95 36.83 0)
+			(at 205.74 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5291,7 +6631,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 33.655 0)
+			(at 205.74 41.275 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5299,7 +6639,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 30.48 0)
+			(at 205.74 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5308,7 +6648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 30.48 0)
+			(at 205.74 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5317,7 +6657,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 234.95 30.48 0)
+			(at 205.74 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5403,6 +6743,176 @@
 		)
 	)
 	(symbol
+		(lib_id "Capacitor:GJM1555C1H1R2WB01D")
+		(at 254 55.88 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "26a20c38-128d-4140-893e-fcf59039c248")
+		(property "Reference" "C31"
+			(at 256.032 56.134 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2pF"
+			(at 251.968 56.134 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
+			(at 250.19 56.8452 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121611_muRata-GJM1555C1H1R2WB01D_C76899.pdf"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1.2pF 50V C0G 0.5pF 0402"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 252.476 54.61 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 251.46 54.61 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Tolerance" "0.5pF"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GJM1555C1H1R2WB01D"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C76899"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "81-GJM1555C1H1R2WB1D"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C76899"
+			(at 254 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "eee0cf31-15fb-49d9-9b47-93d0c0082926")
+		)
+		(pin "1"
+			(uuid "7134a11b-3d41-477c-86b8-f3a10daccc42")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "C31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 107.95 144.78 90)
 		(unit 1)
@@ -5421,7 +6931,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 102.362 144.78 90)
+			(at 104.394 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5702,7 +7212,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 67.0052 26.67 0)
 			(effects
 				(font
@@ -5826,6 +7336,163 @@
 		)
 	)
 	(symbol
+		(lib_id "Inductors:MLG1005S2N0BT000")
+		(at 242.57 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3788a56e-39b7-47ba-9fa0-fe16a5822014")
+		(property "Reference" "L6"
+			(at 242.57 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2nH"
+			(at 242.57 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "7Sigma:L_0402_1005Metric"
+			(at 242.57 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2nH 900mA 0.1nH 0402"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "0.1nH"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rated_Current" "900mA"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "TDK"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C76769"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C76769"
+			(at 242.57 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "81bc2458-6087-4dfd-9ed0-9763559fdd74")
+		)
+		(pin "2"
+			(uuid "016480ee-f499-44f3-9297-3e70daeb85c2")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "L6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Capacitor:CL05A106MP5NUNC")
 		(at 73.66 22.86 0)
 		(unit 1)
@@ -5854,7 +7521,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 74.6252 26.67 0)
 			(effects
 				(font
@@ -5972,6 +7639,176 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Capacitor:GJM1555C1H1R2WB01D")
+		(at 251.46 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "43f6b4db-1acf-4a1e-9642-33f48060d04f")
+		(property "Reference" "C30"
+			(at 251.714 90.678 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2pF"
+			(at 251.714 94.742 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
+			(at 252.4252 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121611_muRata-GJM1555C1H1R2WB01D_C76899.pdf"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1.2pF 50V C0G 0.5pF 0402"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 250.19 94.234 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 250.19 95.25 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Tolerance" "0.5pF"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GJM1555C1H1R2WB01D"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C76899"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "81-GJM1555C1H1R2WB1D"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C76899"
+			(at 251.46 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1f7d2806-40f0-466d-893b-da60a495b8e8")
+		)
+		(pin "1"
+			(uuid "7bcbcbb6-1b60-4730-b48c-e934e835d9a8")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -6133,7 +7970,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "7Sigma:LED_0402_1005Metric"
 			(at 251.46 137.16 0)
 			(effects
 				(font
@@ -6330,24 +8167,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Connectors:KH-IPEX-K501-29")
-		(at 226.06 88.9 0)
+		(lib_id "power:GNDD")
+		(at 220.98 91.44 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "74438f87-11ae-45a5-9376-86b4339b875d")
-		(property "Reference" "J2"
-			(at 226.314 85.852 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_IPEX"
-			(at 215.392 96.266 90)
+		(uuid "63e9e4b0-2936-4257-b52c-f0400ffd02c1")
+		(property "Reference" "#PWR0121"
+			(at 220.98 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6355,8 +8184,16 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "7Sigma:ANT-SMD_KH-IPEX-K501-29"
-			(at 226.06 88.9 0)
+		(property "Value" "GND"
+			(at 220.98 94.615 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6364,8 +8201,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C411563.pdf"
-			(at 226.06 88.9 0)
+		(property "Datasheet" ""
+			(at 220.98 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6373,8 +8210,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "IPEX Connector 6GHz"
-			(at 212.471 96.266 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 220.98 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6382,8 +8219,72 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "kinghelm"
-			(at 226.06 88.9 0)
+		(pin "1"
+			(uuid "fce42eb3-4ba6-4eb8-a20c-9f80dcff514f")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "#PWR0121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Inductors:MLG1005S2N0BT000")
+		(at 260.35 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6aff7168-7567-46d8-99be-146380fdcb06")
+		(property "Reference" "L8"
+			(at 260.35 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2nH"
+			(at 260.35 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "7Sigma:L_0402_1005Metric"
+			(at 260.35 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
+			(at 260.35 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2nH 900mA 0.1nH 0402"
+			(at 260.35 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "0.1nH"
+			(at 260.35 86.36 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6391,8 +8292,35 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "KH-IPEX-K501-29"
-			(at 226.06 88.9 0)
+		(property "Rated_Current" "900mA"
+			(at 260.35 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 260.35 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "TDK"
+			(at 260.35 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
+			(at 260.35 86.36 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6401,7 +8329,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 226.06 88.9 0)
+			(at 260.35 86.36 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6409,8 +8337,8 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "C411563"
-			(at 226.06 88.9 0)
+		(property "Supplier Part Number 1" "C76769"
+			(at 260.35 86.36 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6418,8 +8346,26 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C411563"
-			(at 226.06 88.9 0)
+		(property "Supplier 2" "Mouser"
+			(at 260.35 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
+			(at 260.35 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C76769"
+			(at 260.35 86.36 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6428,21 +8374,237 @@
 			)
 		)
 		(pin "1"
-			(uuid "d9e53002-fc3f-4ccd-bb25-8bafe99e3b41")
+			(uuid "077e1c31-e0b3-4d43-a417-e33793e477d4")
 		)
 		(pin "2"
-			(uuid "db195baf-ba94-46b6-a112-b03b05bb3032")
-		)
-		(pin "3"
-			(uuid "c7fdec4c-c230-4c83-ba14-9e44e8961395")
-		)
-		(pin "4"
-			(uuid "78edf0ae-b286-4026-a181-e1f33127ce02")
+			(uuid "97181b29-452a-4914-a8ee-64b86400f141")
 		)
 		(instances
-			(project ""
+			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "J2")
+					(reference "L8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 251.46 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "78b7dfb2-8900-45e9-b256-208d65b2ff8c")
+		(property "Reference" "#PWR0119"
+			(at 251.46 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 251.46 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 251.46 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a89bdfd1-a55e-487c-92fe-dc0117e2e582")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "#PWR0119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Inductors:MLG1005S2N0BT000")
+		(at 226.06 33.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7dd719e1-7011-4b58-b9ec-0140da1267a0")
+		(property "Reference" "L2"
+			(at 226.06 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2nH"
+			(at 226.06 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "7Sigma:L_0402_1005Metric"
+			(at 226.06 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2nH 900mA 0.1nH 0402"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "0.1nH"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rated_Current" "900mA"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "TDK"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C76769"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C76769"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "86743c3b-0707-4ce8-b22a-a1f049469d96")
+		)
+		(pin "2"
+			(uuid "36d20b8b-1e21-4ca4-9590-915aacb77564")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -6474,7 +8636,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "7Sigma:LED_0402_1005Metric"
 			(at 236.22 137.16 0)
 			(effects
 				(font
@@ -6607,7 +8769,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 237.49 57.15 0)
+		(at 208.28 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6615,7 +8777,7 @@
 		(dnp no)
 		(uuid "88aaa203-e8a8-428c-b01e-e7239ca6079f")
 		(property "Reference" "#PWR025"
-			(at 237.49 63.5 0)
+			(at 208.28 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6624,7 +8786,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 237.49 60.325 0)
+			(at 208.28 64.135 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6632,7 +8794,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 57.15 0)
+			(at 208.28 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6641,7 +8803,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 57.15 0)
+			(at 208.28 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6650,7 +8812,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 237.49 57.15 0)
+			(at 208.28 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6672,7 +8834,7 @@
 	)
 	(symbol
 		(lib_id "Connectors:KH-IPEX-K501-29")
-		(at 237.49 52.07 0)
+		(at 208.28 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6680,7 +8842,7 @@
 		(dnp no)
 		(uuid "8b8331b2-eed6-4950-8147-2f7252188d80")
 		(property "Reference" "J3"
-			(at 237.744 49.022 0)
+			(at 208.534 52.832 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6688,7 +8850,7 @@
 			)
 		)
 		(property "Value" "Conn_IPEX"
-			(at 226.822 59.436 90)
+			(at 197.612 63.246 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6697,7 +8859,7 @@
 			)
 		)
 		(property "Footprint" "7Sigma:ANT-SMD_KH-IPEX-K501-29"
-			(at 237.49 52.07 0)
+			(at 208.28 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6706,7 +8868,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C411563.pdf"
-			(at 237.49 52.07 0)
+			(at 208.28 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6715,7 +8877,7 @@
 			)
 		)
 		(property "Description" "IPEX Connector 6GHz"
-			(at 223.901 59.436 0)
+			(at 194.691 63.246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6724,7 +8886,7 @@
 			)
 		)
 		(property "Manufacturer 1" "kinghelm"
-			(at 237.49 52.07 0)
+			(at 208.28 55.88 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6733,7 +8895,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "KH-IPEX-K501-29"
-			(at 237.49 52.07 0)
+			(at 208.28 55.88 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6742,7 +8904,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 237.49 52.07 0)
+			(at 208.28 55.88 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6751,7 +8913,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C411563"
-			(at 237.49 52.07 0)
+			(at 208.28 55.88 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6760,7 +8922,7 @@
 			)
 		)
 		(property "LCSC Part" "C411563"
-			(at 237.49 52.07 0)
+			(at 208.28 55.88 0)
 			(effects
 				(font
 					(size 1 1)
@@ -6808,7 +8970,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 101.092 152.4 90)
+			(at 103.124 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6873,7 +9035,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 102.362 147.32 90)
+			(at 104.394 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6914,71 +9076,6 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 226.06 93.98 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9d984ef8-b6d8-40f7-be51-b37d506b6094")
-		(property "Reference" "#PWR031"
-			(at 226.06 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 226.06 97.155 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 226.06 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d4b22cc2-09eb-4447-a673-d470b72ed324")
-		)
-		(instances
-			(project "Compass_v1"
-				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
-					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -7717,6 +9814,162 @@
 		)
 	)
 	(symbol
+		(lib_id "Radio:ACS0301U")
+		(at 274.32 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ac49bcaf-01c7-4686-a8a8-9115989dc4ec")
+		(property "Reference" "AE5"
+			(at 272.415 48.895 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "6GHz ~ 8.2GHz"
+			(at 272.415 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "7Sigma:ANT_1206_3216Metric"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://abracon.com/datasheets/ACS0301U.pdf"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Ceramic Chip Antenna 6.24 GHz ~ 8.5 GHz"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Peak Gain" "4.5 dBi"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Working Central Frequency" "7.37 GHz"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "V.S.W.R" "≤2.0"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Abracon LLC."
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "ACS0301U"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C3284774"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "535-ACS0301UCT-ND"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C3284774"
+			(at 274.32 50.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "eef0601b-9722-40d1-befe-eb62412994bd")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "AE5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at 58.42 26.67 0)
 		(unit 1)
@@ -7922,6 +10175,125 @@
 		)
 	)
 	(symbol
+		(lib_id "Connectors:KH-IPEX-K501-29")
+		(at 220.98 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b21cd55d-75c8-4c45-b9a6-4a2354f09694")
+		(property "Reference" "J7"
+			(at 221.234 83.312 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_IPEX"
+			(at 210.312 93.726 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "7Sigma:ANT-SMD_KH-IPEX-K501-29"
+			(at 220.98 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C411563.pdf"
+			(at 220.98 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "IPEX Connector 6GHz"
+			(at 207.391 93.726 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "kinghelm"
+			(at 220.98 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "KH-IPEX-K501-29"
+			(at 220.98 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 220.98 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C411563"
+			(at 220.98 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C411563"
+			(at 220.98 86.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0051c378-3709-4943-b866-5669d167cc27")
+		)
+		(pin "2"
+			(uuid "c823c042-041b-41f2-8417-1b96c799d1d0")
+		)
+		(pin "3"
+			(uuid "b4d5e1b4-72d7-4fcc-9911-41bc8a1cbadd")
+		)
+		(pin "4"
+			(uuid "44696175-3e51-4989-8042-3a2ba52276a9")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 58.42 19.05 0)
 		(unit 1)
@@ -8111,6 +10483,366 @@
 			(project ""
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 233.68 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd3baea7-f364-409b-bc7a-f985d82b18ee")
+		(property "Reference" "#PWR0134"
+			(at 233.68 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 99.695 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 233.68 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "56e2d021-ac8b-4d68-ac28-f8dbb3b02592")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "#PWR0134")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Radio:KH5220-A36")
+		(at 274.32 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c4704e18-0f1d-42e4-861d-fb1c3b66f22c")
+		(property "Reference" "AE7"
+			(at 272.415 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.4GHz"
+			(at 272.415 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "7Sigma:Kinghelm_KH5220-A36"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121246_Shenzhen-Kinghelm-Elec-KH5220-A36_C484543.pdf"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Ceramic Chip Antenna 2.4GHz"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Peak Gain" "4.97 dBi"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Working Central Frequency" "2450 MHz"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "V.S.W.R" "≤2.0"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Shenzhen Kinghelm Elec"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "KH5220-A36"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C484543"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C484543"
+			(at 274.32 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1499eb59-bf18-44fa-aa91-1a63eaf3cde1")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "AE7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Inductors:MLG1005S2N0BT000")
+		(at 226.06 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d4522b16-6ba6-42bd-957f-cfd4bf22b7ff")
+		(property "Reference" "L1"
+			(at 226.06 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2nH"
+			(at 226.06 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "7Sigma:L_0402_1005Metric"
+			(at 226.06 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2412231058_TDK-MLG1005S2N0BT000_C76769.pdf"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2nH 900mA 0.1nH 0402"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "0.1nH"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rated_Current" "900mA"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "TDK"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "MLG1005S2N0BT000"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C76769"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "810-MLG1005S2N0BT000"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C76769"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "170b19c6-bb3d-461e-be5a-773203b62e14")
+		)
+		(pin "2"
+			(uuid "850c9f0e-7724-47ee-9363-dc277ae85b42")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -8337,7 +11069,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "7Sigma:LED_0402_1005Metric"
 			(at 243.84 137.16 0)
 			(effects
 				(font
@@ -8497,7 +11229,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 59.3852 26.67 0)
 			(effects
 				(font
@@ -8892,42 +11624,36 @@
 		)
 	)
 	(symbol
-		(lib_id "Connectors:KH-IPEX-K501-29")
-		(at 234.95 25.4 0)
+		(lib_id "Capacitor:GJM1555C1H1R2WB01D")
+		(at 233.68 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f1bd2ee2-1007-4838-ad86-bf733d836624")
-		(property "Reference" "J4"
-			(at 235.204 22.352 0)
+		(uuid "e5ff05b9-44a9-4bfe-993a-03e8be818c5a")
+		(property "Reference" "C29"
+			(at 233.934 90.678 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "Conn_IPEX"
-			(at 224.282 32.766 90)
+		(property "Value" "1.2pF"
+			(at 233.934 94.742 0)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Footprint" "7Sigma:ANT-SMD_KH-IPEX-K501-29"
-			(at 234.95 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C411563.pdf"
-			(at 234.95 25.4 0)
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
+			(at 234.6452 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8935,8 +11661,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "IPEX Connector 6GHz"
-			(at 221.361 32.766 0)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121611_muRata-GJM1555C1H1R2WB01D_C76899.pdf"
+			(at 233.68 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8944,8 +11670,35 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "kinghelm"
-			(at 234.95 25.4 0)
+		(property "Description" "1.2pF 50V C0G 0.5pF 0402"
+			(at 233.68 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 232.41 94.234 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 232.41 95.25 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Tolerance" "0.5pF"
+			(at 233.68 92.71 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8953,8 +11706,26 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "KH-IPEX-K501-29"
-			(at 234.95 25.4 0)
+		(property "Footprint_Name" "0402"
+			(at 233.68 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 233.68 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GJM1555C1H1R2WB01D"
+			(at 233.68 92.71 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8963,7 +11734,138 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 234.95 25.4 0)
+			(at 233.68 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C76899"
+			(at 233.68 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 233.68 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "81-GJM1555C1H1R2WB1D"
+			(at 233.68 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C76899"
+			(at 233.68 92.71 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "867d68ea-bd27-4c86-9b76-65afea546ce4")
+		)
+		(pin "1"
+			(uuid "a3247705-903f-4d8f-93d0-40e12bf54464")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connectors:KH-IPEX-K501-29")
+		(at 205.74 33.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1bd2ee2-1007-4838-ad86-bf733d836624")
+		(property "Reference" "J4"
+			(at 205.994 29.972 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_IPEX"
+			(at 195.072 40.386 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "7Sigma:ANT-SMD_KH-IPEX-K501-29"
+			(at 205.74 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C411563.pdf"
+			(at 205.74 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "IPEX Connector 6GHz"
+			(at 192.151 40.386 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "kinghelm"
+			(at 205.74 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "KH-IPEX-K501-29"
+			(at 205.74 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 205.74 33.02 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8972,7 +11874,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C411563"
-			(at 234.95 25.4 0)
+			(at 205.74 33.02 0)
 			(effects
 				(font
 					(size 1 1)
@@ -8981,7 +11883,7 @@
 			)
 		)
 		(property "LCSC Part" "C411563"
-			(at 234.95 25.4 0)
+			(at 205.74 33.02 0)
 			(effects
 				(font
 					(size 1 1)
@@ -9005,6 +11907,176 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Capacitor:GJM1555C1H1R2WB01D")
+		(at 254 33.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fe2fa789-83c8-41be-b865-29612fddbd26")
+		(property "Reference" "C32"
+			(at 256.032 33.274 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2pF"
+			(at 251.968 33.274 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
+			(at 250.19 33.9852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2410121611_muRata-GJM1555C1H1R2WB01D_C76899.pdf"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1.2pF 50V C0G 0.5pF 0402"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 252.476 31.75 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 251.46 31.75 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Tolerance" "0.5pF"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint_Name" "0402"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GJM1555C1H1R2WB01D"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "LCSC"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "C76899"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "Mouser"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "81-GJM1555C1H1R2WB1D"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C76899"
+			(at 254 33.02 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "038e16ff-4f30-4025-9527-c3ff0511f877")
+		)
+		(pin "1"
+			(uuid "621463fa-6f14-4cd6-a3fb-0ab327136c45")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/ae30ad7c-b889-467d-9e5b-6ad382de607c"
+					(reference "C32")
 					(unit 1)
 				)
 			)

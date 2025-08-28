@@ -535,7 +535,22 @@
       "Net-(AE4-A)": [
         "SC_50R"
       ],
+      "Net-(AE7-A)": [
+        "SC_50R"
+      ],
       "Net-(C18-Pad1)": [
+        "SC_50R"
+      ],
+      "Net-(C30-Pad1)": [
+        "SC_50R"
+      ],
+      "Net-(C31-Pad2)": [
+        "SC_50R"
+      ],
+      "Net-(C32-Pad2)": [
+        "SC_50R"
+      ],
+      "Net-(C4-Pad1)": [
         "SC_50R"
       ],
       "Net-(C5-Pad2)": [
@@ -544,7 +559,10 @@
       "Net-(C6-Pad2)": [
         "SC_50R"
       ],
-      "Net-(J5-In)": [
+      "Net-(J4-PT)": [
+        "SC_50R"
+      ],
+      "Net-(J7-PT)": [
         "SC_50R"
       ],
       "Net-(U5-RF_IN)": [

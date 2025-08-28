@@ -301,7 +301,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(property "Footprint" "7Sigma:C_0402_1005Metric"
 				(at 0.9652 -3.81 0)
 				(effects
 					(font
@@ -524,7 +524,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(property "Footprint" "7Sigma:C_0402_1005Metric"
 				(at 0.9652 -3.81 0)
 				(effects
 					(font
@@ -756,7 +756,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(property "Footprint" "7Sigma:C_0805_2012Metric"
 				(at 0.9652 -3.81 0)
 				(effects
 					(font
@@ -988,7 +988,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(property "Footprint" "7Sigma:C_0402_1005Metric"
 				(at 0.9652 -3.81 0)
 				(effects
 					(font
@@ -1949,7 +1949,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SOD-523"
+			(property "Footprint" "7Sigma:D_SOD-523"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2156,7 +2156,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "7Sigma:WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A"
+			(property "Footprint" "7Sigma:WSON-10-1EP_2.2x2.0mm_P0.40-EP0.9x1.5mm"
 				(at -0.508 -11.176 0)
 				(effects
 					(font
@@ -5151,374 +5151,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistors:AO3400A"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "Q"
-				(at 5.08 1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "AO3400A"
-				(at 5.08 -1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-				(at 5.08 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO3400A_AO3400A_C20917.html"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "N-Channel MOSFETs"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Power" "1.4W"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Drain Source On Resistance" "26.5mΩ@10V"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Continuous Drain Current" "5.7A"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Drain Source Voltage" "30V"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer 1" "Alpha & Omega Semicon"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer Part Number 1" "AO3400A"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Supplier Part Number 1" "C20917"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Supplier 1" "LCSC"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC Part" "C20917"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "AO3400A_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "AO3400A_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistors:AO3401A"
 			(pin_names
 				(offset 0)
@@ -5545,7 +5177,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(property "Footprint" "7Sigma:SOT-23"
 				(at 5.08 2.54 0)
 				(effects
 					(font
@@ -5563,7 +5195,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "P-Channel MOSFETs"
+			(property "Description" "P-MOS 30V 4A 1.4W SOT-23"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5830,6 +5462,374 @@
 				)
 			)
 			(symbol "AO3401A_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistors:DMN2310UT-13"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "DMN2310UT-13"
+				(at 5.08 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "7Sigma:SOT-523"
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5711683.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "N-MOS 20V 1.2A 290mW SOT-523"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Power" "290mW"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Drain Source On Resistance" "240mΩ@4.5V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Continuous Drain Current" "1.2A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Drain Source Voltage" "20V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer 1" "DIODES"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part Number 1" "DMN2310UT-13"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 1" "C5711683"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 1" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C5711683"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "DMN2310UT-13_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DMN2310UT-13_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -8225,7 +8225,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 171.7548 114.3 0)
 			(effects
 				(font
@@ -8584,7 +8584,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 147.6248 96.52 0)
 			(effects
 				(font
@@ -8998,7 +8998,7 @@
 			)
 		)
 		(property "Value" "BQ27441DRZR-G1A"
-			(at 240.284 90.424 0)
+			(at 240.03 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9666,7 +9666,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 272.7452 40.64 0)
 			(effects
 				(font
@@ -9883,7 +9883,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 183.8452 50.8 0)
 			(effects
 				(font
@@ -10196,7 +10196,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 101.9048 96.52 0)
 			(effects
 				(font
@@ -10403,7 +10403,7 @@
 			)
 		)
 		(property "Value" "22R"
-			(at 53.34 116.078 90)
+			(at 49.53 118.364 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -10747,7 +10747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
+		(property "Footprint" "7Sigma:D_SOD-523"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -10766,24 +10766,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 600mV@200mA 350mA SOD-523"
-			(at 191.77 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 191.77 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
 			(at 191.77 137.16 0)
 			(effects
 				(font
@@ -11030,15 +11012,15 @@
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 177.292 100.838 90)
+			(at 182.88 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "7Sigma:SOT-23"
 			(at 179.07 101.6 0)
 			(effects
 				(font
@@ -11056,7 +11038,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "P-Channel MOSFETs"
+		(property "Description" "P-MOS 30V 4A 1.4W SOT-23"
 			(at 181.61 106.68 0)
 			(effects
 				(font
@@ -11193,7 +11175,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 254.9652 40.64 0)
 			(effects
 				(font
@@ -11550,7 +11532,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 263.8552 40.64 0)
 			(effects
 				(font
@@ -11767,7 +11749,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 93.6752 96.52 0)
 			(effects
 				(font
@@ -12048,7 +12030,7 @@
 			)
 		)
 		(property "Value" "22R"
-			(at 53.34 118.618 90)
+			(at 49.53 120.904 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -13086,7 +13068,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "7Sigma:WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A"
+		(property "Footprint" "7Sigma:WSON-10-1EP_2.2x2.0mm_P0.40-EP0.9x1.5mm"
 			(at 126.492 119.126 0)
 			(effects
 				(font
@@ -13379,7 +13361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 254.3048 113.03 0)
 			(effects
 				(font
@@ -13527,7 +13509,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
+		(property "Footprint" "7Sigma:D_SOD-523"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13546,24 +13528,6 @@
 			)
 		)
 		(property "Description" "Schottky Diode 40V 600mV@200mA 350mA SOD-523"
-			(at 191.77 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 191.77 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
 			(at 191.77 146.05 0)
 			(effects
 				(font
@@ -13876,7 +13840,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "7Sigma:C_0805_2012Metric"
 			(at 172.4152 40.64 0)
 			(effects
 				(font
@@ -14385,7 +14349,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 263.1948 92.71 0)
 			(effects
 				(font
@@ -14509,7 +14473,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistors:AO3400A")
+		(lib_id "Transistors:DMN2310UT-13")
 		(at 176.53 140.97 0)
 		(mirror y)
 		(unit 1)
@@ -14527,7 +14491,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3400A"
+		(property "Value" "DMN2310UT-13"
 			(at 171.45 142.24 0)
 			(effects
 				(font
@@ -14536,7 +14500,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+		(property "Footprint" "7Sigma:SOT-523"
 			(at 171.45 138.43 0)
 			(effects
 				(font
@@ -14545,7 +14509,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_AOS_AO3400A_AO3400A_C20917.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5711683.pdf"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14554,7 +14518,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "N-Channel MOSFETs"
+		(property "Description" "N-MOS 20V 1.2A 290mW SOT-523"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14563,7 +14527,7 @@
 				(hide yes)
 			)
 		)
-		(property "Power" "1.4W"
+		(property "Power" "290mW"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14572,7 +14536,7 @@
 				(hide yes)
 			)
 		)
-		(property "Drain Source On Resistance" "26.5mΩ@10V"
+		(property "Drain Source On Resistance" "240mΩ@4.5V"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14581,7 +14545,7 @@
 				(hide yes)
 			)
 		)
-		(property "Continuous Drain Current" "5.7A"
+		(property "Continuous Drain Current" "1.2A"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14590,7 +14554,7 @@
 				(hide yes)
 			)
 		)
-		(property "Drain Source Voltage" "30V"
+		(property "Drain Source Voltage" "20V"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14599,7 +14563,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "Alpha & Omega Semicon"
+		(property "Manufacturer 1" "DIODES"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14608,7 +14572,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "AO3400A"
+		(property "Manufacturer Part Number 1" "DMN2310UT-13"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14617,7 +14581,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "C20917"
+		(property "Supplier Part Number 1" "C5711683"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14635,7 +14599,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C20917"
+		(property "LCSC Part" "C5711683"
 			(at 176.53 140.97 0)
 			(effects
 				(font
@@ -14885,7 +14849,7 @@
 			)
 		)
 		(property "Value" "10K NTC"
-			(at 157.226 118.364 0)
+			(at 146.685 116.84 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15163,7 +15127,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "7Sigma:C_0402_1005Metric"
 			(at 224.4852 144.78 0)
 			(effects
 				(font

@@ -1922,6 +1922,192 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connectors:Pin_0.7mm_Soldering_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Socket"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "7Sigma:Pin_D0.7mm_W1mm_Soldering"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "None"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "0.7mm Soldering Pin"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer 1" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part Number 1" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 1" "None"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 1" "None"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier 2" "None"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part Number 2" "None"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "None"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Pin_0.7mm_Soldering_Pin_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Diodes:1N5819WT"
 			(pin_numbers
 				(hide yes)
@@ -6599,7 +6785,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 116.84) (xy 44.45 116.84)
+			(xy 52.07 116.84) (xy 44.45 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6649,7 +6835,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 119.38) (xy 66.04 119.38)
+			(xy 59.69 119.38) (xy 69.85 119.38)
 		)
 		(stroke
 			(width 0)
@@ -6967,7 +7153,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 116.84) (xy 66.04 116.84)
+			(xy 59.69 116.84) (xy 69.85 116.84)
 		)
 		(stroke
 			(width 0)
@@ -7213,7 +7399,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 119.38) (xy 44.45 119.38)
+			(xy 52.07 119.38) (xy 44.45 119.38)
 		)
 		(stroke
 			(width 0)
@@ -7525,6 +7711,16 @@
 		)
 		(uuid "08cfd441-6163-4548-b3c3-2d61b38e0b86")
 	)
+	(label "CON_USB_D-"
+		(at 44.45 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1683b8bf-f0d2-4e65-936e-1fa742532234")
+	)
 	(label "VBUS"
 		(at 52.07 101.6 180)
 		(effects
@@ -7596,7 +7792,7 @@
 		(uuid "ae6fe82a-e5a7-4561-95f3-5387183d05cf")
 	)
 	(label "USB_D-"
-		(at 66.04 116.84 180)
+		(at 69.85 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7626,7 +7822,7 @@
 		(uuid "df38b37b-a813-4bb0-b916-2bdb4c44035d")
 	)
 	(label "USB_D+"
-		(at 66.04 119.38 180)
+		(at 69.85 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7634,6 +7830,16 @@
 			(justify right bottom)
 		)
 		(uuid "efef9cd1-d6ed-4c0e-bd06-df569ddf2f5b")
+	)
+	(label "CON_USB_D+"
+		(at 44.45 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4f7e9c4-4357-4ab0-9a7d-c5e7d1dc929c")
 	)
 	(label "PWR_PG"
 		(at 229.87 43.18 180)
@@ -7657,7 +7863,7 @@
 	)
 	(hierarchical_label "USB_DM"
 		(shape tri_state)
-		(at 66.04 116.84 0)
+		(at 69.85 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7734,7 +7940,7 @@
 	)
 	(hierarchical_label "USB_DP"
 		(shape tri_state)
-		(at 66.04 119.38 0)
+		(at 69.85 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7790,7 +7996,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 55.88 116.84 0)
+		(at 52.07 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7798,9 +8004,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a20517b7-327c-429e-b39f-62e0f761e237")
-		(property "Netclass" "D_90"
-			(at 56.5785 114.3 0)
+		(uuid "74604e34-407f-4ffb-bb93-2a28a7eb5ec8")
+		(property "Netclass" "DC_90"
+			(at 52.7685 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7809,7 +8015,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -7.62 2.54 0)
+			(at -11.43 2.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7821,17 +8027,17 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 55.88 119.38 180)
+		(at 59.69 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "fd86ed5d-0a25-4515-b1cd-dd4490159fa3")
-		(property "Netclass" "D_90"
-			(at 56.5785 121.92 0)
+		(uuid "a20517b7-327c-429e-b39f-62e0f761e237")
+		(property "Netclass" "DC_90"
+			(at 60.3885 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7840,7 +8046,69 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -7.62 233.68 0)
+			(at -3.81 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 52.07 119.38 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e9a967d7-5132-4d62-886f-d20954fcc22f")
+		(property "Netclass" "DC_90"
+			(at 52.7685 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -11.43 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 59.69 119.38 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fd86ed5d-0a25-4515-b1cd-dd4490159fa3")
+		(property "Netclass" "DC_90"
+			(at 60.3885 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -3.81 233.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9590,7 +9858,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "3V3"
 			(at 92.71 130.556 0)
 			(effects
 				(font
@@ -10387,7 +10655,7 @@
 	)
 	(symbol
 		(lib_id "Resistor:0402WGF220JTCE")
-		(at 49.53 116.84 90)
+		(at 55.88 116.84 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10395,7 +10663,7 @@
 		(dnp no)
 		(uuid "65ede31e-4d46-45b2-875d-7da52a3baf13")
 		(property "Reference" "R26"
-			(at 49.53 114.808 90)
+			(at 55.88 114.808 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10403,7 +10671,7 @@
 			)
 		)
 		(property "Value" "22R"
-			(at 49.53 118.364 90)
+			(at 55.88 118.364 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -10412,7 +10680,7 @@
 			)
 		)
 		(property "Footprint" "7Sigma:R_0402_1005Metric"
-			(at 49.53 118.618 90)
+			(at 55.88 118.618 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10421,7 +10689,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10430,7 +10698,7 @@
 			)
 		)
 		(property "Description" "22R 63mW 1% 258"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10439,7 +10707,7 @@
 			)
 		)
 		(property "Power" "63mW"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1 1)
@@ -10448,7 +10716,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1 1)
@@ -10457,7 +10725,7 @@
 			)
 		)
 		(property "Footprint_Name" "258"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1 1)
@@ -10466,7 +10734,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Uni-Royal"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1 1)
@@ -10475,7 +10743,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "0402WGF220JTCE"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1 1)
@@ -10484,7 +10752,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1 1)
@@ -10493,7 +10761,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C25092"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1 1)
@@ -10502,7 +10770,7 @@
 			)
 		)
 		(property "LCSC Part" "C25092"
-			(at 49.53 116.84 0)
+			(at 55.88 116.84 0)
 			(effects
 				(font
 					(size 1 1)
@@ -10526,6 +10794,134 @@
 		)
 	)
 	(symbol
+		(lib_id "Connectors:Pin_0.7mm_Soldering_Pin")
+		(at 275.59 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6adf4b90-9a87-45aa-80ad-9c05004d28e5")
+		(property "Reference" "POS1"
+			(at 275.59 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Socket"
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "7Sigma:Pin_D0.7mm_W1mm_Soldering"
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "None"
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.7mm Soldering Pin"
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" ""
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" ""
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "None"
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "None"
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "None"
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "None"
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "None"
+			(at 275.59 104.14 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6ec1ced1-8a21-425a-ae6d-4622544ff99c")
+		)
+		(instances
+			(project ""
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
+					(reference "POS1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 271.78 33.02 0)
 		(unit 1)
@@ -10543,7 +10939,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "3V3"
 			(at 271.78 29.464 0)
 			(effects
 				(font
@@ -11316,7 +11712,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "3V3"
 			(at 227.33 54.356 0)
 			(effects
 				(font
@@ -12014,7 +12410,7 @@
 	)
 	(symbol
 		(lib_id "Resistor:0402WGF220JTCE")
-		(at 49.53 119.38 90)
+		(at 55.88 119.38 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12022,7 +12418,7 @@
 		(dnp no)
 		(uuid "8fd315a7-a19d-4179-9ab9-f3451fca74c5")
 		(property "Reference" "R27"
-			(at 49.53 121.412 90)
+			(at 55.88 121.412 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12030,7 +12426,7 @@
 			)
 		)
 		(property "Value" "22R"
-			(at 49.53 120.904 90)
+			(at 55.88 120.904 90)
 			(do_not_autoplace yes)
 			(effects
 				(font
@@ -12039,7 +12435,7 @@
 			)
 		)
 		(property "Footprint" "7Sigma:R_0402_1005Metric"
-			(at 49.53 121.158 90)
+			(at 55.88 121.158 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12048,7 +12444,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12057,7 +12453,7 @@
 			)
 		)
 		(property "Description" "22R 63mW 1% 258"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12066,7 +12462,7 @@
 			)
 		)
 		(property "Power" "63mW"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12075,7 +12471,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12084,7 +12480,7 @@
 			)
 		)
 		(property "Footprint_Name" "258"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12093,7 +12489,7 @@
 			)
 		)
 		(property "Manufacturer 1" "Uni-Royal"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12102,7 +12498,7 @@
 			)
 		)
 		(property "Manufacturer Part Number 1" "0402WGF220JTCE"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12111,7 +12507,7 @@
 			)
 		)
 		(property "Supplier 1" "LCSC"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12120,7 +12516,7 @@
 			)
 		)
 		(property "Supplier Part Number 1" "C25092"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12129,7 +12525,7 @@
 			)
 		)
 		(property "LCSC Part" "C25092"
-			(at 49.53 119.38 0)
+			(at 55.88 119.38 0)
 			(effects
 				(font
 					(size 1 1)
@@ -12288,6 +12684,134 @@
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
 					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connectors:Pin_0.7mm_Soldering_Pin")
+		(at 275.59 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9106171d-cfc2-4b04-8bc9-4dc127b7b4ed")
+		(property "Reference" "NEG1"
+			(at 275.59 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Socket"
+			(at 275.59 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "7Sigma:Pin_D0.7mm_W1mm_Soldering"
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "None"
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.7mm Soldering Pin"
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" ""
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" ""
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "None"
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "None"
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 2" "None"
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 2" "None"
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "None"
+			(at 275.59 106.68 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8ce07bf7-3de6-41c1-9ab3-a434ecda3932")
+		)
+		(instances
+			(project "Compass_v1"
+				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5/aa830f52-6c3b-452e-bd35-0bd53c51d633"
+					(reference "NEG1")
 					(unit 1)
 				)
 			)
@@ -12995,7 +13519,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "3V3"
 			(at 99.06 130.556 0)
 			(effects
 				(font

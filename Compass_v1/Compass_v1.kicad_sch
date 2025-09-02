@@ -105,6 +105,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 147.32) (xy 113.03 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "345cd1a1-9c0f-4a67-9097-7d61a95001b5")
+	)
+	(wire
+		(pts
 			(xy 95.25 85.09) (xy 113.03 85.09)
 		)
 		(stroke
@@ -913,6 +923,16 @@
 				(justify left)
 			)
 		)
+		(pin "LED2_DIN" output
+			(at 113.03 147.32 180)
+			(uuid "460994f2-21ec-4ad2-8a05-22f0e854d45b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Compass_v1"
 				(path "/1e1eed8a-9070-49da-b17f-722f1ac93be5"
@@ -968,6 +988,16 @@
 		(pin "LED_nEN" input
 			(at 95.25 142.24 0)
 			(uuid "cab03c67-0818-4475-93e1-e0e07c2ebc6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED2_DIN" input
+			(at 95.25 147.32 0)
+			(uuid "1bd50b7e-89c5-4ba3-b1a6-b64b7725cff5")
 			(effects
 				(font
 					(size 1.27 1.27)

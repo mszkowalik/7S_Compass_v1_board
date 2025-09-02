@@ -16,3 +16,6 @@ https://github.com/ETH-PBL/UWB_DualAntenna_AoA/blob/main/Hardware/T_module/Proje
 
 BLE Long range + mesh?
 https://github.com/jnsbyr/nrf52-ble-test
+
+PDOE
+https://www.youtube.com/watch?v=5k938MZiHXY

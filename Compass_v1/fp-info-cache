@@ -1,4 +1,4 @@
-26380054949322065
+26392351946988210
 7Sigma
 ANT-SMD_KH-IPEX-K501-29
 
@@ -44,6 +44,13 @@ BAT-TH_HU2032-LF
 7Sigma
 CP_Elec_6.3x7.7
 SMD capacitor, aluminum electrolytic, Nichicon, 6.3x7.7mm
+capacitor electrolytic
+0
+2
+2
+7Sigma
+CP_Elec_10x10
+SMD capacitor, aluminum electrolytic, Nichicon, 10.0x10.0mm
 capacitor electrolytic
 0
 2
@@ -189,12 +196,12 @@ Through hole vertical IDC box header THT 2x05 2.54mm double row
 10
 10
 7Sigma
-Infineon_PG-TDSON-8_6.15x5.15mm
-Infineon, PG-TDSON-8, 6.15x5.15x1mm, https://www.infineon.com/dgdl/Infineon-BSC520N15NS3_-DS-v02_02-en.pdf?fileId=db3a30432239cccd0122eee57d9b21a4
-Infineon OptiMOS
+IDC-SMD_10P-P1.27-3220-10-0300-00
+
+
 0
-21
-5
+10
+10
 7Sigma
 Kinghelm_KH5220-A36
 Kinghelm_KH5220-A36
@@ -392,12 +399,26 @@ Through hole angled pin header THT 1x02 2.54mm single row
 2
 2
 7Sigma
+PinHeader_2x05_P1.27mm_Vertical_SMD
+surface-mounted straight pin header, 2x05, 1.27mm pitch, double rows
+Surface mounted pin header SMD 2x05 1.27mm double row
+0
+10
+10
+7Sigma
 PinHeader_2x07_P2.54mm_Vertical
 Through hole straight pin header, 2x07, 2.54mm pitch, double rows
 Through hole pin header THT 2x07 2.54mm double row
 0
 14
 14
+7Sigma
+Pin_D0.7mm_W1mm_Soldering
+
+
+0
+1
+1
 7Sigma
 QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias
 QFN, 56 Pin (https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf#page=634), generated with kicad-footprint-generator ipc_noLead_generator.py
@@ -494,7 +515,7 @@ SON-12_L4.0-W2.5-P0.40-BL-EP
 
 
 0
-13
+18
 13
 7Sigma
 SOT-23
@@ -510,6 +531,13 @@ SOT TO_SOT_SMD
 0
 3
 3
+7Sigma
+SOT-23-5
+SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py
+SOT TO_SOT_SMD
+0
+5
+5
 7Sigma
 SOT-23-6
 SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py
@@ -581,6 +609,13 @@ Tactile Switch
 4
 2
 7Sigma
+TDSON-8_6.15x5.15mm
+Infineon, PG-TDSON-8, 6.15x5.15x1mm, https://www.infineon.com/dgdl/Infineon-BSC520N15NS3_-DS-v02_02-en.pdf?fileId=db3a30432239cccd0122eee57d9b21a4
+Infineon OptiMOS
+0
+21
+8
+7Sigma
 TSOP-6_1.65x3.05mm_P0.95mm
 TSOP-6 package (comparable to TSOT-23), https://www.vishay.com/docs/71200/71200.pdf
 Jedec MO-193C TSOP-6L
@@ -627,14 +662,14 @@ VSON-14_L4.0-W3.0-P0.50-BL-EP_TI_DSJ
 
 
 0
-15
+20
 15
 7Sigma
 WSON-10-1EP_2.2x2.0mm_P0.40-EP0.9x1.5mm
 
 
 0
-11
+13
 11
 7Sigma
 XCVR_LC76G
@@ -104895,6 +104930,13 @@ HVSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL-EP
 11
 11
 easyeda2kicad
+IDC-SMD_10P-P1.27-3220-10-0300-00
+
+
+0
+10
+10
+easyeda2kicad
 IND-SMD_L4.1-W4.1_SPM40XX
 
 
@@ -105062,6 +105104,13 @@ SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL
 0
 16
 16
+easyeda2kicad
+SON-12_L4.0-W2.5-P0.40-BL-EP
+
+
+0
+13
+13
 easyeda2kicad
 SOP-8_L4.9-W3.9-P1.27-LS6.0-BL
 

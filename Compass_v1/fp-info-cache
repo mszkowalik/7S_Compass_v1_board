@@ -1,4 +1,4 @@
-26392351946988210
+26404763972462544
 7Sigma
 ANT-SMD_KH-IPEX-K501-29
 
@@ -41,6 +41,13 @@ BAT-TH_HU2032-LF
 0
 3
 3
+7Sigma
+CP_EIA-7343-31_Kemet-D
+Tantalum Capacitor SMD Kemet-D (7343-31 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf), generated with kicad-footprint-generator
+capacitor tantalum
+0
+2
+2
 7Sigma
 CP_Elec_6.3x7.7
 SMD capacitor, aluminum electrolytic, Nichicon, 6.3x7.7mm
@@ -276,6 +283,13 @@ cjiang ftc molded power shielded
 L_Murata_DFE201610P
 Inductor, Murata, DFE201610P, 2.0x1.6x1.0mm, (https://www.murata.com/~/media/webrenewal/products/inductor/chip/tokoproducts/wirewoundmetalalloychiptype/m_dfe201610p.ashx), generated with kicad-footprint-generator gen_inductor.py
 power chip flatwire
+0
+2
+2
+7Sigma
+L_SMD_L5.8-W5.2
+
+
 0
 2
 2
@@ -546,6 +560,13 @@ SOT TO_SOT_SMD
 6
 6
 7Sigma
+SOT-223
+module CMS SOT223 4 pins
+CMS SOT
+0
+4
+4
+7Sigma
 SOT-353_SC-70-5
 SOT-353, SC-70-5
 SOT-353 SC-70-5
@@ -588,6 +609,13 @@ SW-SMD_4P-L4.2-W3.2-P2.15-LS4.5
 4
 4
 7Sigma
+SW-SMD_L6.0-W3.5-LS8.4
+
+
+0
+2
+2
+7Sigma
 SW-SMD_TS24CA
 
 
@@ -629,6 +657,20 @@ TSSOP SO
 0
 20
 20
+7Sigma
+TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal
+Terminal Block Phoenix MKDS-1,5-2-5.08, 2 pins, pitch 5.08mm, size 10.2x9.8mm, drill diameter 1.3mm, pad diameter 2.6mm, http://www.farnell.com/datasheets/100425.pdf, script-generated using https://gitlab.com/kicad/libraries/kicad-footprint-generator/-/tree/master/scripts/TerminalBlock_Phoenix
+THT Terminal Block Phoenix MKDS-1,5-2-5.08 pitch 5.08mm size 10.2x9.8mm drill 1.3mm pad 2.6mm
+0
+2
+2
+7Sigma
+USB-3.1-SMD_U262-161N-4BVC11
+
+
+0
+20
+17
 7Sigma
 USB-B-TH_USB-B01
 
@@ -104945,6 +104987,13 @@ IND-SMD_L4.1-W4.1_SPM40XX
 2
 easyeda2kicad
 IND-SMD_L5.8-W5.2
+
+
+0
+2
+2
+easyeda2kicad
+KEY-SMD_L6.0-W3.5-LS8.4
 
 
 0

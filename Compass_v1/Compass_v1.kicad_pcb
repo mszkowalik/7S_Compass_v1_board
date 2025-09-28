@@ -1091,7 +1091,7 @@
 		(uuid "03213f90-d1cd-4dbd-a99e-f835f39b3582")
 		(at 132.051376 91.359015 -85.67)
 		(property "Reference" "U37"
-			(at -0.000001 -1.8 274.33)
+			(at -0.000002 -1.8 274.33)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "978b350f-40c2-469e-9d86-a806738b55a4")
@@ -2376,7 +2376,7 @@
 			(uuid "22f729f3-184a-437b-a95e-3be99cb95677")
 		)
 		(fp_line
-			(start -0.9 -0.890001)
+			(start -0.9 -0.890002)
 			(end -0.9 0.89)
 			(stroke
 				(width 0.05)
@@ -7341,7 +7341,7 @@
 			(net 5 "GND")
 			(pinfunction "PGND")
 			(pintype "unspecified")
-			(uuid "cc73595a-74ee-4a22-8efd-12fd6a9aba6c")
+			(uuid "cefb22b3-dee1-441b-8c24-cb9f136a36b1")
 		)
 		(pad "15" thru_hole circle
 			(at 0 0 180)
@@ -7352,7 +7352,7 @@
 			(net 5 "GND")
 			(pinfunction "PGND")
 			(pintype "unspecified")
-			(uuid "cc73595a-74ee-4a22-8efd-12fd6a9aba6c")
+			(uuid "87d61f2f-fb39-47ec-94f6-50abec1ae8d7")
 		)
 		(pad "15" smd custom
 			(at 0 0 180)
@@ -7379,7 +7379,7 @@
 					(fill yes)
 				)
 			)
-			(uuid "cc73595a-74ee-4a22-8efd-12fd6a9aba6c")
+			(uuid "cb977d4b-7fa9-4ec0-8a9b-436016617b94")
 		)
 		(pad "15" thru_hole circle
 			(at 1 -0.5 180)
@@ -7390,7 +7390,7 @@
 			(net 5 "GND")
 			(pinfunction "PGND")
 			(pintype "unspecified")
-			(uuid "cc73595a-74ee-4a22-8efd-12fd6a9aba6c")
+			(uuid "5d1a3c2e-5a43-4416-a62d-d18c84027caa")
 		)
 		(pad "15" thru_hole circle
 			(at 1 0.5 180)
@@ -7401,7 +7401,7 @@
 			(net 5 "GND")
 			(pinfunction "PGND")
 			(pintype "unspecified")
-			(uuid "cc73595a-74ee-4a22-8efd-12fd6a9aba6c")
+			(uuid "cfae7401-9fa2-4e44-bad5-77fe144e17d4")
 		)
 		(embedded_fonts no)
 		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/VSON-14_L4.0-W3.0-H1.0-P0.50.wrl"
@@ -11138,7 +11138,7 @@
 		(sheetfile "LED.kicad_sch")
 		(attr smd)
 		(fp_circle
-			(center -1.11 -0.909999)
+			(center -1.11 -0.909998)
 			(end -1.05 -0.91)
 			(stroke
 				(width 0.25)
@@ -19554,7 +19554,7 @@
 			(net 5 "GND")
 			(pinfunction "EP")
 			(pintype "unspecified")
-			(uuid "d081d207-f430-4cc1-ae09-be9226937efd")
+			(uuid "bf42aee1-c2b2-42e9-94b0-c33888633781")
 		)
 		(pad "13" thru_hole circle
 			(at 0 0 180)
@@ -19565,7 +19565,7 @@
 			(net 5 "GND")
 			(pinfunction "EP")
 			(pintype "unspecified")
-			(uuid "d081d207-f430-4cc1-ae09-be9226937efd")
+			(uuid "f1052706-b4ef-4ee0-a3a2-7ef5c130df2e")
 		)
 		(pad "13" smd custom
 			(at 0 0 180)
@@ -19589,7 +19589,7 @@
 					(fill yes)
 				)
 			)
-			(uuid "d081d207-f430-4cc1-ae09-be9226937efd")
+			(uuid "7e7bcb25-5e56-486b-8851-f2051446530e")
 		)
 		(pad "13" thru_hole circle
 			(at 0.6 -0.9 180)
@@ -19600,7 +19600,7 @@
 			(net 5 "GND")
 			(pinfunction "EP")
 			(pintype "unspecified")
-			(uuid "d081d207-f430-4cc1-ae09-be9226937efd")
+			(uuid "1dc0b821-bcbf-41fd-b283-ff85f2d0ae63")
 		)
 		(pad "13" thru_hole circle
 			(at 0.6 0.9 180)
@@ -19611,7 +19611,7 @@
 			(net 5 "GND")
 			(pinfunction "EP")
 			(pintype "unspecified")
-			(uuid "d081d207-f430-4cc1-ae09-be9226937efd")
+			(uuid "e33c60cd-ac0b-4a6d-9389-c47e75af3177")
 		)
 		(embedded_fonts no)
 		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/SON-12_L4.0-W2.5-H1-P0.40-BL-EP.wrl"
@@ -28833,7 +28833,7 @@
 		)
 		(fp_line
 			(start -0.9 -0.89)
-			(end -0.9 0.890001)
+			(end -0.9 0.890002)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -38077,7 +38077,7 @@
 			(net 5 "GND")
 			(pinfunction "SHIELD")
 			(pintype "passive")
-			(uuid "1fb7efdd-9796-4022-a2c6-c7e453e0072d")
+			(uuid "db3bed9b-dc91-40ce-bb3b-39c96972716d")
 		)
 		(pad "S1" thru_hole oval
 			(at 4.32 -3.125)
@@ -38088,7 +38088,7 @@
 			(net 5 "GND")
 			(pinfunction "SHIELD")
 			(pintype "passive")
-			(uuid "1fb7efdd-9796-4022-a2c6-c7e453e0072d")
+			(uuid "eeaff9db-3318-4afe-80a2-97aa76f3ad32")
 		)
 		(pad "S1" thru_hole oval
 			(at 4.32 1.075)
@@ -38099,7 +38099,7 @@
 			(net 5 "GND")
 			(pinfunction "SHIELD")
 			(pintype "passive")
-			(uuid "1fb7efdd-9796-4022-a2c6-c7e453e0072d")
+			(uuid "b8bd8270-6483-431a-8c09-63c936cdb282")
 		)
 		(embedded_fonts no)
 		(model "${SEVENSIGMA_DIR}/3DModels/USB-3.1-SMD_16P-L8.9-W7.3-H3.3-P0.5.step"
@@ -38299,7 +38299,7 @@
 		)
 		(fp_circle
 			(center -0.65 -0.65)
-			(end -0.620001 -0.65)
+			(end -0.620002 -0.65)
 			(stroke
 				(width 0.06)
 				(type solid)
@@ -43233,7 +43233,7 @@
 			(net 5 "GND")
 			(pinfunction "EP")
 			(pintype "unspecified")
-			(uuid "cd2e9a8b-6f02-4710-a885-761b1d281b2f")
+			(uuid "2826ec01-b801-4ff7-b97c-405d43aa23f0")
 		)
 		(pad "11" thru_hole circle
 			(at 0.4 0 270)
@@ -43244,7 +43244,7 @@
 			(net 5 "GND")
 			(pinfunction "EP")
 			(pintype "unspecified")
-			(uuid "cd2e9a8b-6f02-4710-a885-761b1d281b2f")
+			(uuid "16bb3b5a-decb-49df-a1e7-d521d7007e6c")
 		)
 		(embedded_fonts no)
 		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A.wrl"
